@@ -1,311 +1,311 @@
 Date,Time,Currency,Impact,Event,Actual,Forecast,Previous,Scrape_Time
-Tue Dec 15 2026,20:15,USD,Medium,ADP Employment Change Weekly,1250,-,12000,2026-12-22 07:59:57
-Tue Dec 15 2026,20:30,USD,Medium,NY Empire State Manufacturing Index,15.9,10,7.8,2026-12-22 07:59:57
-Tue Dec 15 2026,20:30,USD,Low,PPI Ex Food Energy and Trade Services MoM,0.4,-,0.4,2026-12-22 07:59:57
-Tue Dec 15 2026,20:30,USD,Low,Core PPI YoY,4.9,5.1,4.7,2026-12-22 07:59:57
-Tue Dec 15 2026,20:30,USD,High,PPI MoM,-0.1,-0.2,0.1,2026-12-22 07:59:57
-Tue Dec 15 2026,20:30,USD,Low,PPI YoY,5.7,5.9,6.3,2026-12-22 07:59:57
-Tue Dec 15 2026,20:30,USD,Medium,Core PPI MoM,0.4,0.2,0,2026-12-22 07:59:57
-Tue Dec 15 2026,20:30,USD,Low,PPI Ex Food Energy and Trade Services YoY,4.9,-,4.8,2026-12-22 07:59:57
-Tue Dec 15 2026,20:30,USD,Medium,PPI Machinery Manufacturing,201.28,-,201.15,2026-12-22 07:59:57
-Tue Dec 15 2026,20:30,USD,Low,PPI,159.731,-,160.254,2026-12-22 07:59:57
-Tue Dec 15 2026,20:55,USD,Low,Redbook YoY,9.8,-,9.6,2026-12-22 07:59:57
-Wed Dec 16 2026,00:00,USD,Medium,NOPA Soybean Oil Stocks,1.374,1.207,1.171,2026-12-22 07:59:57
-Wed Dec 16 2026,00:00,USD,Low,NOPA Crush Report,226.33,225.75,234.191,2026-12-22 07:59:57
-Wed Dec 16 2026,04:00,USD,Low,Foreign Bond Investment,-22.8,-,80.8,2026-12-22 07:59:57
-Wed Dec 16 2026,04:00,USD,Low,Overall Net Capital Flows,19.1,-,265.6,2026-12-22 07:59:57
-Wed Dec 16 2026,04:00,USD,Medium,Net Long-term TIC Flows,-13.7,-,160.1,2026-12-22 07:59:57
-Wed Dec 16 2026,04:30,USD,Low,API Cushing Number,-0.695,-,-0.42,2026-12-22 07:59:57
-Wed Dec 16 2026,04:30,USD,Medium,API Crude Oil Stock Change,-1.432,0.8,2.231,2026-12-22 07:59:57
-Wed Dec 16 2026,04:30,USD,Low,API Distillate Stocks,0.255,1.4,5.064,2026-12-22 07:59:57
-Wed Dec 16 2026,04:30,USD,Low,API Gasoline Stocks,0.495,2,5.146,2026-12-22 07:59:57
-Wed Dec 16 2026,04:30,USD,Low,API Heating Oil,0.398,-,-0.646,2026-12-22 07:59:57
-Wed Dec 16 2026,04:30,USD,Low,API Crude Imports,-0.98,-,1.199,2026-12-22 07:59:57
-Wed Dec 16 2026,04:30,USD,Low,API Product Imports,-0.341,-,-0.187,2026-12-22 07:59:57
-Wed Dec 16 2026,04:30,USD,Low,API Crude Runs,-0.067,-,0.082,2026-12-22 07:59:57
-Wed Dec 16 2026,19:00,USD,Medium,MBA 5/1 ARM Contract Rate,6.15,-,6.4,2026-12-22 07:59:57
-Wed Dec 16 2026,19:00,USD,Medium,MBA 5/1 ARM Effective Rate,6.56,-,6.74,2026-12-22 07:59:57
-Wed Dec 16 2026,19:00,USD,Medium,MBA 15-Year Mortgage Contract Rate,6.59,-,6.73,2026-12-22 07:59:57
-Wed Dec 16 2026,19:00,USD,Medium,MBA 15-Year Mortgage Effective Rate,6.83,-,6.95,2026-12-22 07:59:57
-Wed Dec 16 2026,19:00,USD,Medium,MBA 15-Year Mortgage Points,0.97,-,0.9,2026-12-22 07:59:57
-Wed Dec 16 2026,19:00,USD,Low,MBA Mortgage Applications,-0.9,-,-0.8,2026-12-22 07:59:57
-Wed Dec 16 2026,19:00,USD,Medium,MBA 30-Year Mortgage Rate,7.32,-,7.35,2026-12-22 07:59:57
-Wed Dec 16 2026,19:00,USD,Low,MBA Mortgage Market Index,200.9,-,202.8,2026-12-22 07:59:57
-Wed Dec 16 2026,19:00,USD,Low,MBA Purchase Index,148.7,-,149,2026-12-22 07:59:57
-Wed Dec 16 2026,19:00,USD,Low,MBA Mortgage Refinance Index,502.7,-,505.4,2026-12-22 07:59:57
-Wed Dec 16 2026,19:00,USD,Medium,MBA 5/1 ARM Points,1.1,-,0.93,2026-12-22 07:59:57
-Wed Dec 16 2026,20:30,USD,Low,Retail Sales Control Group,0.7,0.4,0.4,2026-12-22 07:59:57
-Wed Dec 16 2026,20:30,USD,Medium,Retail Sales Ex Autos MoM,0,-0.1,0.6,2026-12-22 07:59:57
-Wed Dec 16 2026,20:30,USD,High,Retail Sales MoM,0,0,0.3,2026-12-22 07:59:57
-Wed Dec 16 2026,20:30,USD,Low,Retail Sales Ex Gas/Autos MoM,0.7,-,0.4,2026-12-22 07:59:57
-Wed Dec 16 2026,20:30,USD,Low,Retail Sales YoY,6.25,-,6.89,2026-12-22 07:59:57
-Wed Dec 16 2026,21:15,USD,Low,Capacity Utilization,76.7,76.8,76.9,2026-12-22 07:59:57
-Wed Dec 16 2026,21:15,USD,Low,Manufacturing Production MoM,-0.2,0.2,0.4,2026-12-22 07:59:57
-Wed Dec 16 2026,21:15,USD,Medium,Industrial Production MoM,-0.1,0.1,-0.4,2026-12-22 07:59:57
-Wed Dec 16 2026,21:15,USD,Low,Industrial Production YoY,1.84,-,1.83,2026-12-22 07:59:57
-Wed Dec 16 2026,21:45,USD,Medium,S&P Global Services PMI Flash,-,54.4,-,2026-12-22 07:59:57
-Wed Dec 16 2026,21:45,USD,Medium,S&P Global Composite PMI Flash,-,-,-,2026-12-22 07:59:57
-Wed Dec 16 2026,21:45,USD,Medium,S&P Global Manufacturing PMI Flash,-,54,-,2026-12-22 07:59:57
-Wed Dec 16 2026,22:00,USD,Medium,Business Inventories MoM,0.7,0.7,0.7,2026-12-22 07:59:57
-Wed Dec 16 2026,22:00,USD,Low,Retail Inventories Ex Autos MoM,0.6,-,0.7,2026-12-22 07:59:57
-Wed Dec 16 2026,22:00,USD,Medium,NAHB Housing Market Index,24,25,25,2026-12-22 07:59:57
-Wed Dec 16 2026,22:30,USD,Medium,EIA Ethanol Production,1205,-,1170,2026-12-22 07:59:57
-Wed Dec 16 2026,22:30,USD,Medium,EIA Ethanol Stocks,24121,-,23992,2026-12-22 07:59:57
-Wed Dec 16 2026,22:30,USD,Low,EIA Cushing Crude Oil Stocks Change,-0.257,-,-0.53,2026-12-22 07:59:57
-Wed Dec 16 2026,22:30,USD,Low,EIA Crude Oil Imports Change,-1.69,-,0.92,2026-12-22 07:59:57
-Wed Dec 16 2026,22:30,USD,Low,EIA Refinery Crude Runs Change,-0.272,-,0.037,2026-12-22 07:59:57
-Wed Dec 16 2026,22:30,USD,Low,EIA Distillate Fuel Production Change,0.024,-,-0.059,2026-12-22 07:59:57
-Wed Dec 16 2026,22:30,USD,Low,EIA Gasoline Production Change,-0.022,-,-0.286,2026-12-22 07:59:57
-Wed Dec 16 2026,22:30,USD,Medium,EIA Crude Oil Stocks Change,-2.074,0.8,2.36,2026-12-22 07:59:57
-Wed Dec 16 2026,22:30,USD,Low,EIA Distillate Stocks Change,0.637,1.4,5.89,2026-12-22 07:59:57
-Wed Dec 16 2026,22:30,USD,Medium,EIA Gasoline Stocks Change,3.109,2,4.42,2026-12-22 07:59:57
-Wed Dec 16 2026,22:30,USD,Low,EIA Heating Oil Stocks Change,0.159,-,-0.938,2026-12-22 07:59:57
-Wed Dec 16 2026,22:30,USD,Low,United States-EIA OIL STOCKS-EIA Weekly Rfg Stocks*,0.001,-,0.002,2026-12-22 07:59:57
-Wed Dec 16 2026,22:30,USD,Low,EIA Product Imports Change,-0.195,-,0.111,2026-12-22 07:59:57
-Wed Dec 16 2026,22:30,USD,Low,EIA Refinery Utilization Change,-0.8,-0.2,-0.1,2026-12-22 07:59:57
-Wed Dec 16 2026,22:30,USD,Medium,EIA Crude Oil Exports Change,0.746,-,-0.18,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Medium,United States-Imports/Exports-Export Prices YY *,11.9,-,11.7,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Medium,Export Prices MoM,-0.7,-0.8,1.3,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Medium,Import Prices MoM,0.8,-0.4,1.1,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,Import Prices YoY,9.7,-,8.03,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,High,Housing Starts,1.191,1.254,1.282,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Medium,Housing Starts MoM,-7.1,-,7.1,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,High,Building Permits Prel,1.191,1.31,1.295,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Medium,Building Permits MoM Prel,-8.2,-,-7.4,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,Philly Fed Business Conditions,26.4,-,33.6,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,Philly Fed CAPEX Index,35.1,-,18.9,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Medium,Philadelphia Fed Manufacturing Index,2.3,12,6.3,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,Philly Fed Employment,5.3,-,11.6,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,Philly Fed New Orders,21.5,-,-0.4,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,Philly Fed Prices Paid,51.3,-,58.2,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,USDA Beef Net Export Sales,9.2,-,7.8,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,USDA Beef Gross Export Sales,11.1,-,15.7,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,USDA Corn Net Export Sales Next Year,0,-,0,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,USDA Corn Net Export Sales Total,1020.5,-,950.8,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,USDA Soybean Meal Net Export Sales Next Year,0,-,0,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,USDA Soybean Meal Net Export Sales,298.1,-,74.3,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,USDA Soybean Meal Net Export Sales Total,298.1,-,74.3,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,USDA Corn Net Export Sales,1020.5,-,950.8,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,USDA Corn Gross Export Sales,1039.9,-,967.1,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,United States-ExportSales-Soybn Oil Exp Sls Nxt Yr Net *,0,-,0,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,USDA Soybean Oil Net Export Sales,-0.9,-,1.9,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,USDA Soybean Oil Net Export Sales Total,-0.9,-,1.9,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Medium,USDA Pork Net Export Sales,23.9,-,35.5,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Medium,USDA Pork Gross Export Sales,26.8,-,39.4,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,USDA Soybean Net Export Sales Next Year,14.5,-,0.6,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,USDA Soybean Net Export Sales,1026.5,-,2268.9,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,USDA Soybean Gross Export Sales,1063.6,-,2324.4,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,USDA Soybean Net Export Sales Total,1041,-,2269.5,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,USDA Upland Cotton Net Export Sales,74.8,-,526.3,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,USDA Upland Cotton Gross Export Sales,98.3,-,535,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,USDA Wheat Net Export Sales Next Year,30,-,12.6,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,USDA Wheat Net Export Sales,493.9,-,399.9,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,USDA Wheat Gross Export Sales,603.1,-,412.2,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,USDA Wheat Net Export Sales Total,523.9,-,412.5,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,Jobless Claims 4-week Average,187,-,192.25,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Medium,Initial Jobless Claims,181,195,195,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,Continuing Jobless Claims,1683,1690,1653,2026-12-22 07:59:57
-Thu Dec 17 2026,20:30,USD,Low,Export Prices YoY,11.91,-,11.76,2026-12-22 07:59:57
-Thu Dec 17 2026,22:00,USD,Medium,Pending Home Sales Index,62.7,-,63.1,2026-12-22 07:59:57
-Thu Dec 17 2026,22:00,USD,Medium,Pending Home Sales MoM,-0.6,-0.1,-4.5,2026-12-22 07:59:57
-Thu Dec 17 2026,22:30,USD,Low,EIA Natural Gas Stocks Change,-55,-,-23,2026-12-22 07:59:57
-Thu Dec 17 2026,23:00,USD,Low,Kansas Fed Composite Index,14,-,18,2026-12-22 07:59:57
-Thu Dec 17 2026,23:00,USD,Low,Kansas Fed Manufacturing Index,20,-,23,2026-12-22 07:59:57
-Thu Dec 17 2026,23:30,USD,Medium,4-Week Bill Auction Allotted at High,11.97,-,67.44,2026-12-22 07:59:57
-Thu Dec 17 2026,23:30,USD,Medium,4-Week Bill Auction Bid-to-Cover,2.94,-,2.92,2026-12-22 07:59:57
-Thu Dec 17 2026,23:30,USD,Low,4-Week Bill Auction,4.135,-,4.105,2026-12-22 07:59:57
-Thu Dec 17 2026,23:30,USD,Medium,4-Week Bill Auction Total Accepted,-,-,-,2026-12-22 07:59:57
-Fri Dec 18 2026,00:00,USD,Low,30-Year Mortgage Rate,7.15,-,7.23,2026-12-22 07:59:57
-Fri Dec 18 2026,04:30,USD,Low,Fed Balance Sheet,6.74968,-,6.74311,2026-12-22 07:59:57
-Fri Dec 18 2026,20:30,USD,Medium,Current Account,-361.4,-320,-260,2026-12-22 07:59:57
-Fri Dec 18 2026,22:00,USD,Low,Michigan Inflation Expectations Final,3.5,-,3.7,2026-12-22 07:59:57
-Fri Dec 18 2026,22:00,USD,Low,Michigan 5 Year Inflation Expectations Final,3.2,-,3.3,2026-12-22 07:59:57
-Fri Dec 18 2026,22:00,USD,Low,Michigan Current Conditions Final,52.9,51.4,49.4,2026-12-22 07:59:57
-Fri Dec 18 2026,22:00,USD,Low,Michigan Consumer Expectations Final,58.7,58.2,52.9,2026-12-22 07:59:57
-Fri Dec 18 2026,22:00,USD,Medium,Michigan Consumer Sentiment Final,56.4,55.7,51.5,2026-12-22 07:59:57
-Fri Dec 18 2026,22:00,USD,Low,CB Leading Index MoM,-0.5,-0.1,-0.2,2026-12-22 07:59:57
-Sat Dec 19 2026,02:00,USD,Medium,Baker Hughes Gas Rig Count,126,-,126,2026-12-22 07:59:57
-Sat Dec 19 2026,02:00,USD,Low,Baker Hughes Oil Rig Count,476,-,472,2026-12-22 07:59:57
-Sat Dec 19 2026,03:00,USD,Low,Cattle Marketed,99,99.2,95,2026-12-22 07:59:57
-Sat Dec 19 2026,03:00,USD,Low,Cattle Placed on Feed,95,101.5,93,2026-12-22 07:59:57
-Sat Dec 19 2026,03:00,USD,Low,Cattle on Feed,98,99.4,99,2026-12-22 07:59:57
-Mon Dec 21 2026,20:30,USD,Medium,Chicago Fed National Activity Index,-0.15,-,0,2026-12-22 07:59:57
-Mon Dec 21 2026,23:00,USD,Low,USDA Corn Export Inspections,984.184,-,1088.284,2026-12-22 07:59:57
-Mon Dec 21 2026,23:00,USD,Low,USDA Soybean Export Inspections,1161.695,-,1287.538,2026-12-22 07:59:57
-Mon Dec 21 2026,23:00,USD,Low,USDA Wheat Export Inspections,431.977,-,398.476,2026-12-22 07:59:57
-Mon Dec 21 2026,23:30,USD,Medium,3-Month Bill Auction Allotted at High,4,-,48.07,2026-12-22 07:59:57
-Mon Dec 21 2026,23:30,USD,Medium,3-Month Bill Auction Bid-to-Cover,2.82,-,2.72,2026-12-22 07:59:57
-Mon Dec 21 2026,23:30,USD,Low,3-Month Bill Auction,4.345,-,4.28,2026-12-22 07:59:57
-Mon Dec 21 2026,23:30,USD,Medium,3-Month Bill Auction Total Accepted,-,-,-,2026-12-22 07:59:57
-Mon Dec 21 2026,23:30,USD,Medium,6-Month Bill Auction Allotted at High,10.68,-,76.63,2026-12-22 07:59:57
-Mon Dec 21 2026,23:30,USD,Medium,6-Month Bill Auction Bid-to-Cover,2.69,-,2.76,2026-12-22 07:59:57
-Mon Dec 21 2026,23:30,USD,Low,6-Month Bill Auction,4.5,-,4.435,2026-12-22 07:59:57
-Mon Dec 21 2026,23:30,USD,Medium,6-Month Bill Auction Total Accepted,89.0703,-,88.4166,2026-12-22 07:59:57
-Tue Dec 22 2026,20:15,USD,Medium,ADP Employment Change Weekly,-,-,1250,2026-12-22 07:59:57
-Tue Dec 22 2026,20:55,USD,Low,Redbook YoY,-,-,9.8,2026-12-22 07:59:57
-Tue Dec 22 2026,22:00,USD,Medium,CB Consumer Confidence,-,102,103.3,2026-12-22 07:59:57
-Tue Dec 22 2026,22:00,USD,Low,Richmond Fed Manufacturing Shipments Index,-,-,2,2026-12-22 07:59:57
-Tue Dec 22 2026,22:00,USD,Low,Richmond Fed Composite Index,-,-,3,2026-12-22 07:59:57
-Tue Dec 22 2026,22:00,USD,Low,Richmond Fed Services Revenues Index,-,-,-7,2026-12-22 07:59:57
-Tue Dec 22 2026,23:30,USD,Medium,52-Week Bill Auction Allotted at High,-,-,-,2026-12-22 07:59:57
-Tue Dec 22 2026,23:30,USD,Medium,52-Week Bill Auction Bid-to-Cover,-,-,-,2026-12-22 07:59:57
-Tue Dec 22 2026,23:30,USD,Low,52-Week Bill Auction,-,-,-,2026-12-22 07:59:57
-Tue Dec 22 2026,23:30,USD,Medium,52-Week Bill Auction Total Accepted,-,-,-,2026-12-22 07:59:57
-Wed Dec 23 2026,01:00,USD,Medium,5-Year TIPS Auction Allotted at High,-,-,-,2026-12-22 07:59:57
-Wed Dec 23 2026,01:00,USD,Medium,5-Year TIPS Auction Bid-to-Cover,-,-,-,2026-12-22 07:59:57
-Wed Dec 23 2026,01:00,USD,Low,5-Year TIPS Auction,-,-,-,2026-12-22 07:59:57
-Wed Dec 23 2026,01:00,USD,Medium,5-Year TIPS Auction Total Accepted,-,-,-,2026-12-22 07:59:57
-Wed Dec 23 2026,01:00,USD,Medium,20-Year Bond Auction Allotted at High,-,-,-,2026-12-22 07:59:57
-Wed Dec 23 2026,01:00,USD,Medium,20-Year Bond Auction Bid-to-Cover,-,-,-,2026-12-22 07:59:57
-Wed Dec 23 2026,01:00,USD,Low,20-Year Bond Auction,-,-,-,2026-12-22 07:59:57
-Wed Dec 23 2026,01:00,USD,Medium,20-Year Bond Auction Total Accepted,-,-,-,2026-12-22 07:59:57
-Wed Dec 23 2026,01:00,USD,Low,Money Supply,-,-,23.5328,2026-12-22 07:59:57
-Wed Dec 23 2026,04:30,USD,Low,API Cushing Number,-,-,-0.695,2026-12-22 07:59:57
-Wed Dec 23 2026,04:30,USD,Medium,API Crude Oil Stock Change,-,-0.26,-1.432,2026-12-22 07:59:57
-Wed Dec 23 2026,04:30,USD,Low,API Distillate Stocks,-,0.62,0.255,2026-12-22 07:59:57
-Wed Dec 23 2026,04:30,USD,Low,API Gasoline Stocks,-,1.81,0.495,2026-12-22 07:59:57
-Wed Dec 23 2026,04:30,USD,Low,API Heating Oil,-,-,0.398,2026-12-22 07:59:57
-Wed Dec 23 2026,04:30,USD,Low,API Crude Imports,-,-,-0.98,2026-12-22 07:59:57
-Wed Dec 23 2026,04:30,USD,Low,API Product Imports,-,-,-0.341,2026-12-22 07:59:57
-Wed Dec 23 2026,04:30,USD,Low,API Crude Runs,-,-,-0.067,2026-12-22 07:59:57
-Wed Dec 23 2026,19:00,USD,Medium,MBA 5/1 ARM Contract Rate,-,-,6.15,2026-12-22 07:59:57
-Wed Dec 23 2026,19:00,USD,Medium,MBA 5/1 ARM Effective Rate,-,-,6.56,2026-12-22 07:59:57
-Wed Dec 23 2026,19:00,USD,Medium,MBA 15-Year Mortgage Contract Rate,-,-,6.59,2026-12-22 07:59:57
-Wed Dec 23 2026,19:00,USD,Medium,MBA 15-Year Mortgage Effective Rate,-,-,6.83,2026-12-22 07:59:57
-Wed Dec 23 2026,19:00,USD,Medium,MBA 15-Year Mortgage Points,-,-,0.97,2026-12-22 07:59:57
-Wed Dec 23 2026,19:00,USD,Low,MBA Mortgage Applications,-,-,-0.9,2026-12-22 07:59:57
-Wed Dec 23 2026,19:00,USD,Medium,MBA 30-Year Mortgage Rate,-,-,7.32,2026-12-22 07:59:57
-Wed Dec 23 2026,19:00,USD,Low,MBA Mortgage Market Index,-,-,200.9,2026-12-22 07:59:57
-Wed Dec 23 2026,19:00,USD,Low,MBA Purchase Index,-,-,148.7,2026-12-22 07:59:57
-Wed Dec 23 2026,19:00,USD,Low,MBA Mortgage Refinance Index,-,-,502.7,2026-12-22 07:59:57
-Wed Dec 23 2026,19:00,USD,Medium,MBA 5/1 ARM Points,-,-,1.1,2026-12-22 07:59:57
-Wed Dec 23 2026,20:00,USD,Low,Building Permits Final,-,-,1.297,2026-12-22 07:59:57
-Wed Dec 23 2026,20:00,USD,Low,Building Permits MoM Final,-,-,-7.2,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,Real Personal Spending MoM,-,-,0,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,High,Personal Spending MoM,-,0.3,0.3,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Medium,PCE Services Prices ex Energy & Housing MoM,-,-,0.3,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Medium,"PCE Prices ex Food, Energy & Housing MoM",-,-,0.3,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,Core PCE Price Index YoY,-,3.4,3.3,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Medium,PCE Price Index MoM,-,0.1,0.3,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,High,Core PCE Price Index MoM,-,0.2,0.3,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Medium,PCE Price Index YoY,-,3.7,3.8,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,High,Personal Income MoM,-,0.3,0.7,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,Corporate Profits QoQ Final,-,-,7.7,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,Core PCE Prices QoQ Final,-,2.5,3.3,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Medium,GDP Price Index QoQ Final,-,1.9,6.1,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,High,GDP Growth Rate QoQ Final,-,4.3,2.2,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,GDP Sales QoQ Final,-,2.6,2.8,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,Real Consumer Spending QoQ Final,-,-,3.8,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,PCE Prices QoQ Final,-,-,5,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Medium,"PCE Prices ex Food, Energy & Housing QoQ Final",-,-,3.1,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Medium,PCE Services Prices ex Energy & Housing QoQ Final,-,-,3.6,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,Durable Goods Orders ex Defense MoM,-,-,0.4,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,High,Durable Goods Orders MoM,-,-0.6,0.2,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Medium,Durable Goods Orders Ex Transp MoM,-,0.5,0.5,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,Non Defense Goods Orders Ex Air,-,0.7,1.2,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,USDA Beef Net Export Sales,-,-,9.2,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,USDA Beef Gross Export Sales,-,-,11.1,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,USDA Corn Net Export Sales Next Year,-,-,0,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,USDA Corn Net Export Sales Total,-,-,1020.5,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,USDA Soybean Meal Net Export Sales Next Year,-,-,0,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,USDA Soybean Meal Net Export Sales,-,-,298.1,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,USDA Soybean Meal Net Export Sales Total,-,-,298.1,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,USDA Corn Net Export Sales,-,-,1020.5,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,USDA Corn Gross Export Sales,-,-,1039.9,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,United States-ExportSales-Soybn Oil Exp Sls Nxt Yr Net *,-,-,0,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,USDA Soybean Oil Net Export Sales,-,-,-0.9,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,USDA Soybean Oil Net Export Sales Total,-,-,-0.9,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Medium,USDA Pork Net Export Sales,-,-,23.9,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Medium,USDA Pork Gross Export Sales,-,-,26.8,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,USDA Soybean Net Export Sales Next Year,-,-,14.5,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,USDA Soybean Net Export Sales,-,-,1026.5,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,USDA Soybean Gross Export Sales,-,-,1063.6,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,USDA Soybean Net Export Sales Total,-,-,1041,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,USDA Upland Cotton Net Export Sales,-,-,74.8,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,USDA Upland Cotton Gross Export Sales,-,-,98.3,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,USDA Wheat Net Export Sales Next Year,-,-,30,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,USDA Wheat Net Export Sales,-,-,493.9,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,USDA Wheat Gross Export Sales,-,-,603.1,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,USDA Wheat Net Export Sales Total,-,-,523.9,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,Jobless Claims 4-week Average,-,-,187,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Medium,Initial Jobless Claims,-,190,181,2026-12-22 07:59:57
-Wed Dec 23 2026,20:30,USD,Low,Continuing Jobless Claims,-,1678,1683,2026-12-22 07:59:57
-Wed Dec 23 2026,22:00,USD,Low,Dallas Fed Trimmed Mean PCE,-,-,2.8,2026-12-22 07:59:57
-Wed Dec 23 2026,22:00,USD,Medium,New Home Sales,-,0.65,0.701,2026-12-22 07:59:57
-Wed Dec 23 2026,22:00,USD,Medium,New Home Sales MoM,-,-,14.2,2026-12-22 07:59:57
-Wed Dec 23 2026,22:30,USD,Medium,EIA Ethanol Production,1205,-,1205,2026-12-22 07:59:57
-Wed Dec 23 2026,22:30,USD,Medium,EIA Ethanol Stocks,24121,-,24121,2026-12-22 07:59:57
-Wed Dec 23 2026,22:30,USD,Low,EIA Cushing Crude Oil Stocks Change,-,-,-0.257,2026-12-22 07:59:57
-Wed Dec 23 2026,22:30,USD,Low,EIA Crude Oil Imports Change,-,-,-1.69,2026-12-22 07:59:57
-Wed Dec 23 2026,22:30,USD,Low,EIA Refinery Crude Runs Change,-,-,-0.272,2026-12-22 07:59:57
-Wed Dec 23 2026,22:30,USD,Low,EIA Distillate Fuel Production Change,-,-,0.024,2026-12-22 07:59:57
-Wed Dec 23 2026,22:30,USD,Low,EIA Gasoline Production Change,-,-,-0.022,2026-12-22 07:59:57
-Wed Dec 23 2026,22:30,USD,Medium,EIA Crude Oil Stocks Change,-,-0.26,-2.074,2026-12-22 07:59:57
-Wed Dec 23 2026,22:30,USD,Low,EIA Distillate Stocks Change,-,0.62,0.637,2026-12-22 07:59:57
-Wed Dec 23 2026,22:30,USD,Medium,EIA Gasoline Stocks Change,-,1.81,3.109,2026-12-22 07:59:57
-Wed Dec 23 2026,22:30,USD,Low,EIA Heating Oil Stocks Change,-,-,0.159,2026-12-22 07:59:57
-Wed Dec 23 2026,22:30,USD,Low,United States-EIA OIL STOCKS-EIA Weekly Rfg Stocks*,-,-,0.001,2026-12-22 07:59:57
-Wed Dec 23 2026,22:30,USD,Low,EIA Product Imports Change,-,-,-0.195,2026-12-22 07:59:57
-Wed Dec 23 2026,22:30,USD,Low,EIA Refinery Utilization Change,-,-0.2,-0.8,2026-12-22 07:59:57
-Wed Dec 23 2026,22:30,USD,Medium,EIA Crude Oil Exports Change,-,-,0.746,2026-12-22 07:59:57
-Wed Dec 23 2026,23:30,USD,Medium,2-Year FRN Auction Allotted at High,-,-,-,2026-12-22 07:59:57
-Wed Dec 23 2026,23:30,USD,Medium,2-Year FRN Auction Bid-to-Cover,-,-,-,2026-12-22 07:59:57
-Wed Dec 23 2026,23:30,USD,Low,2-Year FRN Auction,-,-,-,2026-12-22 07:59:57
-Wed Dec 23 2026,23:30,USD,Medium,2-Year FRN Auction Total Accepted,-,-,-,2026-12-22 07:59:57
-Thu Dec 24 2026,00:00,USD,Low,EIA Natural Gas Stocks Change,-,-,-55,2026-12-22 07:59:57
-Thu Dec 24 2026,02:00,USD,Medium,Baker Hughes Gas Rig Count,-,-,126,2026-12-22 07:59:57
-Thu Dec 24 2026,02:00,USD,Low,Baker Hughes Oil Rig Count,-,-,476,2026-12-22 07:59:57
-Thu Dec 24 2026,03:00,USD,Low,Quarterly Hogs and Pigs Inventory,-,-,-,2026-12-22 07:59:57
-Thu Dec 24 2026,03:00,USD,Low,Cold Storage Beef Stocks,-,-,420.851,2026-12-22 07:59:57
-Thu Dec 24 2026,03:00,USD,Low,Cold Storage Frozen Orange Juice Stocks,-,-,0.48,2026-12-22 07:59:57
-Thu Dec 24 2026,03:00,USD,Low,Cold Storage Pork Belly Stocks,-,-,20.938,2026-12-22 07:59:57
-Thu Dec 24 2026,23:30,USD,Medium,4-Week Bill Auction Allotted at High,-,-,-,2026-12-22 07:59:57
-Thu Dec 24 2026,23:30,USD,Medium,4-Week Bill Auction Bid-to-Cover,-,-,-,2026-12-22 07:59:57
-Thu Dec 24 2026,23:30,USD,Low,4-Week Bill Auction,-,-,-,2026-12-22 07:59:57
-Thu Dec 24 2026,23:30,USD,Medium,4-Week Bill Auction Total Accepted,-,-,-,2026-12-22 07:59:57
-Fri Dec 25 2026,00:00,USD,Low,30-Year Mortgage Rate,-,-,7.15,2026-12-22 07:59:57
-Mon Dec 28 2026,20:30,USD,Medium,Retail Inventories Ex Autos MoM Adv,-,-,0.6,2026-12-22 07:59:57
-Mon Dec 28 2026,20:30,USD,Medium,Wholesale Inventories MoM Adv,-,-,0.9,2026-12-22 07:59:57
-Mon Dec 28 2026,20:30,USD,Medium,Goods Trade Balance Adv,-,-145.6,-149.5,2026-12-22 07:59:57
-Mon Dec 28 2026,22:30,USD,Medium,Dallas Fed Manufacturing Index,-,-,6.8,2026-12-22 07:59:57
-Mon Dec 28 2026,23:00,USD,Low,USDA Corn Export Inspections,-,-,984.184,2026-12-22 07:59:57
-Mon Dec 28 2026,23:00,USD,Low,USDA Soybean Export Inspections,-,-,1161.695,2026-12-22 07:59:57
-Mon Dec 28 2026,23:00,USD,Low,USDA Wheat Export Inspections,-,-,431.977,2026-12-22 07:59:57
-Mon Dec 28 2026,23:30,USD,Medium,3-Month Bill Auction Allotted at High,-,-,-,2026-12-22 07:59:57
-Mon Dec 28 2026,23:30,USD,Medium,3-Month Bill Auction Bid-to-Cover,-,-,-,2026-12-22 07:59:57
-Mon Dec 28 2026,23:30,USD,Low,3-Month Bill Auction,-,-,-,2026-12-22 07:59:57
-Mon Dec 28 2026,23:30,USD,Medium,3-Month Bill Auction Total Accepted,-,-,-,2026-12-22 07:59:57
-Mon Dec 28 2026,23:30,USD,Medium,6-Month Bill Auction Allotted at High,-,-,-,2026-12-22 07:59:57
-Mon Dec 28 2026,23:30,USD,Medium,6-Month Bill Auction Bid-to-Cover,-,-,-,2026-12-22 07:59:57
-Mon Dec 28 2026,23:30,USD,Low,6-Month Bill Auction,-,-,-,2026-12-22 07:59:57
-Mon Dec 28 2026,23:30,USD,Medium,6-Month Bill Auction Total Accepted,-,-,-,2026-12-22 07:59:57
-Tue Dec 29 2026,01:00,USD,Medium,2-Year Note Auction Allotted at High,-,-,-,2026-12-22 07:59:57
-Tue Dec 29 2026,01:00,USD,Medium,2-Year Note Auction Bid-to-Cover,-,-,-,2026-12-22 07:59:57
-Tue Dec 29 2026,01:00,USD,Low,2-Year Note Auction,-,-,-,2026-12-22 07:59:57
-Tue Dec 29 2026,01:00,USD,Medium,2-Year Note Auction Total Accepted,-,-,-,2026-12-22 07:59:57
-Tue Dec 29 2026,01:00,USD,Medium,5-Year Note Auction Allotted at High,-,-,-,2026-12-22 07:59:57
-Tue Dec 29 2026,01:00,USD,Medium,5-Year Note Auction Bid-to-Cover,-,-,-,2026-12-22 07:59:57
-Tue Dec 29 2026,01:00,USD,Low,5-Year Note Auction,-,-,-,2026-12-22 07:59:57
-Tue Dec 29 2026,01:00,USD,Medium,5-Year Note Auction Total Accepted,-,-,-,2026-12-22 07:59:57
-Tue Dec 29 2026,04:30,USD,Low,Fed Balance Sheet,-,-,6.74968,2026-12-22 07:59:57
-Tue Dec 29 2026,20:55,USD,Low,Redbook YoY,-,-,-,2026-12-22 07:59:57
-Tue Dec 29 2026,21:00,USD,Low,House Price Index,-,-,444.4,2026-12-22 07:59:57
-Tue Dec 29 2026,21:00,USD,Low,House Price Index MoM,-,-,0,2026-12-22 07:59:57
-Tue Dec 29 2026,21:00,USD,Low,House Price Index YoY,-,-,2.5,2026-12-22 07:59:57
-Tue Dec 29 2026,21:00,USD,Low,S&P/Case-Shiller Home Price MoM,-,-,-0.5,2026-12-22 07:59:57
-Tue Dec 29 2026,21:00,USD,Medium,S&P/Case-Shiller 20-City Home Price MoM s.a,-,0.1,0.1,2026-12-22 07:59:57
-Tue Dec 29 2026,21:00,USD,Medium,S&P/Case-Shiller Home Price YoY,-,2.4,2.6,2026-12-22 07:59:57
-Tue Dec 29 2026,22:30,USD,Low,Dallas Fed Services Revenues Index,-,-,4.5,2026-12-22 07:59:57
-Tue Dec 29 2026,22:30,USD,Low,Dallas Fed Services Index,-,-,-2.1,2026-12-22 07:59:57
-Wed Dec 30 2026,01:00,USD,Medium,7-Year Note Auction Allotted at High,-,-,-,2026-12-22 07:59:57
-Wed Dec 30 2026,01:00,USD,Medium,7-Year Note Auction Bid-to-Cover,-,-,-,2026-12-22 07:59:57
-Wed Dec 30 2026,01:00,USD,Low,7-Year Note Auction,-,-,-,2026-12-22 07:59:57
-Wed Dec 30 2026,01:00,USD,Medium,7-Year Note Auction Total Accepted,-,-,-,2026-12-22 07:59:57
-Wed Dec 30 2026,04:30,USD,Low,API Cushing Number,-,-,-,2026-12-22 07:59:57
-Wed Dec 30 2026,04:30,USD,Medium,API Crude Oil Stock Change,-,-,-,2026-12-22 07:59:57
-Wed Dec 30 2026,04:30,USD,Low,API Distillate Stocks,-,-,-,2026-12-22 07:59:57
-Wed Dec 30 2026,04:30,USD,Low,API Gasoline Stocks,-,-,-,2026-12-22 07:59:57
-Wed Dec 30 2026,04:30,USD,Low,API Heating Oil,-,-,-,2026-12-22 07:59:57
-Wed Dec 30 2026,04:30,USD,Low,API Crude Imports,-,-,-,2026-12-22 07:59:57
-Wed Dec 30 2026,04:30,USD,Low,API Product Imports,-,-,-,2026-12-22 07:59:57
-Wed Dec 30 2026,04:30,USD,Low,API Crude Runs,-,-,-,2026-12-22 07:59:57
+Tue Dec 15 2026,20:15,USD,Medium,ADP Employment Change Weekly,1250,-,12000,2026-12-22 15:35:23
+Tue Dec 15 2026,20:30,USD,Medium,NY Empire State Manufacturing Index,15.9,10,7.8,2026-12-22 15:35:23
+Tue Dec 15 2026,20:30,USD,Low,PPI Ex Food Energy and Trade Services MoM,0.4,-,0.4,2026-12-22 15:35:23
+Tue Dec 15 2026,20:30,USD,Low,Core PPI YoY,4.9,5.1,4.7,2026-12-22 15:35:23
+Tue Dec 15 2026,20:30,USD,High,PPI MoM,-0.1,-0.2,0.1,2026-12-22 15:35:23
+Tue Dec 15 2026,20:30,USD,Low,PPI YoY,5.7,5.9,6.3,2026-12-22 15:35:23
+Tue Dec 15 2026,20:30,USD,Medium,Core PPI MoM,0.4,0.2,0,2026-12-22 15:35:23
+Tue Dec 15 2026,20:30,USD,Low,PPI Ex Food Energy and Trade Services YoY,4.9,-,4.8,2026-12-22 15:35:23
+Tue Dec 15 2026,20:30,USD,Medium,PPI Machinery Manufacturing,201.28,-,201.15,2026-12-22 15:35:23
+Tue Dec 15 2026,20:30,USD,Low,PPI,159.731,-,160.254,2026-12-22 15:35:23
+Tue Dec 15 2026,20:55,USD,Low,Redbook YoY,9.8,-,9.6,2026-12-22 15:35:23
+Wed Dec 16 2026,00:00,USD,Medium,NOPA Soybean Oil Stocks,1.374,1.207,1.171,2026-12-22 15:35:23
+Wed Dec 16 2026,00:00,USD,Low,NOPA Crush Report,226.33,225.75,234.191,2026-12-22 15:35:23
+Wed Dec 16 2026,04:00,USD,Low,Foreign Bond Investment,-22.8,-,80.8,2026-12-22 15:35:23
+Wed Dec 16 2026,04:00,USD,Low,Overall Net Capital Flows,19.1,-,265.6,2026-12-22 15:35:23
+Wed Dec 16 2026,04:00,USD,Medium,Net Long-term TIC Flows,-13.7,-,160.1,2026-12-22 15:35:23
+Wed Dec 16 2026,04:30,USD,Low,API Cushing Number,-0.695,-,-0.42,2026-12-22 15:35:23
+Wed Dec 16 2026,04:30,USD,Medium,API Crude Oil Stock Change,-1.432,0.8,2.231,2026-12-22 15:35:23
+Wed Dec 16 2026,04:30,USD,Low,API Distillate Stocks,0.255,1.4,5.064,2026-12-22 15:35:23
+Wed Dec 16 2026,04:30,USD,Low,API Gasoline Stocks,0.495,2,5.146,2026-12-22 15:35:23
+Wed Dec 16 2026,04:30,USD,Low,API Heating Oil,0.398,-,-0.646,2026-12-22 15:35:23
+Wed Dec 16 2026,04:30,USD,Low,API Crude Imports,-0.98,-,1.199,2026-12-22 15:35:23
+Wed Dec 16 2026,04:30,USD,Low,API Product Imports,-0.341,-,-0.187,2026-12-22 15:35:23
+Wed Dec 16 2026,04:30,USD,Low,API Crude Runs,-0.067,-,0.082,2026-12-22 15:35:23
+Wed Dec 16 2026,19:00,USD,Medium,MBA 5/1 ARM Contract Rate,6.15,-,6.4,2026-12-22 15:35:23
+Wed Dec 16 2026,19:00,USD,Medium,MBA 5/1 ARM Effective Rate,6.56,-,6.74,2026-12-22 15:35:23
+Wed Dec 16 2026,19:00,USD,Medium,MBA 15-Year Mortgage Contract Rate,6.59,-,6.73,2026-12-22 15:35:23
+Wed Dec 16 2026,19:00,USD,Medium,MBA 15-Year Mortgage Effective Rate,6.83,-,6.95,2026-12-22 15:35:23
+Wed Dec 16 2026,19:00,USD,Medium,MBA 15-Year Mortgage Points,0.97,-,0.9,2026-12-22 15:35:23
+Wed Dec 16 2026,19:00,USD,Low,MBA Mortgage Applications,-0.9,-,-0.8,2026-12-22 15:35:23
+Wed Dec 16 2026,19:00,USD,Medium,MBA 30-Year Mortgage Rate,7.32,-,7.35,2026-12-22 15:35:23
+Wed Dec 16 2026,19:00,USD,Low,MBA Mortgage Market Index,200.9,-,202.8,2026-12-22 15:35:23
+Wed Dec 16 2026,19:00,USD,Low,MBA Purchase Index,148.7,-,149,2026-12-22 15:35:23
+Wed Dec 16 2026,19:00,USD,Low,MBA Mortgage Refinance Index,502.7,-,505.4,2026-12-22 15:35:23
+Wed Dec 16 2026,19:00,USD,Medium,MBA 5/1 ARM Points,1.1,-,0.93,2026-12-22 15:35:23
+Wed Dec 16 2026,20:30,USD,Low,Retail Sales Control Group,0.7,0.4,0.4,2026-12-22 15:35:23
+Wed Dec 16 2026,20:30,USD,Medium,Retail Sales Ex Autos MoM,0,-0.1,0.6,2026-12-22 15:35:23
+Wed Dec 16 2026,20:30,USD,High,Retail Sales MoM,0,0,0.3,2026-12-22 15:35:23
+Wed Dec 16 2026,20:30,USD,Low,Retail Sales Ex Gas/Autos MoM,0.7,-,0.4,2026-12-22 15:35:23
+Wed Dec 16 2026,20:30,USD,Low,Retail Sales YoY,6.25,-,6.89,2026-12-22 15:35:23
+Wed Dec 16 2026,21:15,USD,Low,Capacity Utilization,76.7,76.8,76.9,2026-12-22 15:35:23
+Wed Dec 16 2026,21:15,USD,Low,Manufacturing Production MoM,-0.2,0.2,0.4,2026-12-22 15:35:23
+Wed Dec 16 2026,21:15,USD,Medium,Industrial Production MoM,-0.1,0.1,-0.4,2026-12-22 15:35:23
+Wed Dec 16 2026,21:15,USD,Low,Industrial Production YoY,1.84,-,1.83,2026-12-22 15:35:23
+Wed Dec 16 2026,21:45,USD,Medium,S&P Global Services PMI Flash,-,54.4,-,2026-12-22 15:35:23
+Wed Dec 16 2026,21:45,USD,Medium,S&P Global Composite PMI Flash,-,-,-,2026-12-22 15:35:23
+Wed Dec 16 2026,21:45,USD,Medium,S&P Global Manufacturing PMI Flash,-,54,-,2026-12-22 15:35:23
+Wed Dec 16 2026,22:00,USD,Medium,Business Inventories MoM,0.7,0.7,0.7,2026-12-22 15:35:23
+Wed Dec 16 2026,22:00,USD,Low,Retail Inventories Ex Autos MoM,0.6,-,0.7,2026-12-22 15:35:23
+Wed Dec 16 2026,22:00,USD,Medium,NAHB Housing Market Index,24,25,25,2026-12-22 15:35:23
+Wed Dec 16 2026,22:30,USD,Medium,EIA Ethanol Production,1205,-,1170,2026-12-22 15:35:23
+Wed Dec 16 2026,22:30,USD,Medium,EIA Ethanol Stocks,24121,-,23992,2026-12-22 15:35:23
+Wed Dec 16 2026,22:30,USD,Low,EIA Cushing Crude Oil Stocks Change,-0.257,-,-0.53,2026-12-22 15:35:23
+Wed Dec 16 2026,22:30,USD,Low,EIA Crude Oil Imports Change,-1.69,-,0.92,2026-12-22 15:35:23
+Wed Dec 16 2026,22:30,USD,Low,EIA Refinery Crude Runs Change,-0.272,-,0.037,2026-12-22 15:35:23
+Wed Dec 16 2026,22:30,USD,Low,EIA Distillate Fuel Production Change,0.024,-,-0.059,2026-12-22 15:35:23
+Wed Dec 16 2026,22:30,USD,Low,EIA Gasoline Production Change,-0.022,-,-0.286,2026-12-22 15:35:23
+Wed Dec 16 2026,22:30,USD,Medium,EIA Crude Oil Stocks Change,-2.074,0.8,2.36,2026-12-22 15:35:23
+Wed Dec 16 2026,22:30,USD,Low,EIA Distillate Stocks Change,0.637,1.4,5.89,2026-12-22 15:35:23
+Wed Dec 16 2026,22:30,USD,Medium,EIA Gasoline Stocks Change,3.109,2,4.42,2026-12-22 15:35:23
+Wed Dec 16 2026,22:30,USD,Low,EIA Heating Oil Stocks Change,0.159,-,-0.938,2026-12-22 15:35:23
+Wed Dec 16 2026,22:30,USD,Low,United States-EIA OIL STOCKS-EIA Weekly Rfg Stocks*,0.001,-,0.002,2026-12-22 15:35:23
+Wed Dec 16 2026,22:30,USD,Low,EIA Product Imports Change,-0.195,-,0.111,2026-12-22 15:35:23
+Wed Dec 16 2026,22:30,USD,Low,EIA Refinery Utilization Change,-0.8,-0.2,-0.1,2026-12-22 15:35:23
+Wed Dec 16 2026,22:30,USD,Medium,EIA Crude Oil Exports Change,0.746,-,-0.18,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Medium,United States-Imports/Exports-Export Prices YY *,11.9,-,11.7,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Medium,Export Prices MoM,-0.7,-0.8,1.3,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Medium,Import Prices MoM,0.8,-0.4,1.1,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,Import Prices YoY,9.7,-,8.03,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,High,Housing Starts,1.191,1.254,1.282,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Medium,Housing Starts MoM,-7.1,-,7.1,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,High,Building Permits Prel,1.191,1.31,1.295,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Medium,Building Permits MoM Prel,-8.2,-,-7.4,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,Philly Fed Business Conditions,26.4,-,33.6,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,Philly Fed CAPEX Index,35.1,-,18.9,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Medium,Philadelphia Fed Manufacturing Index,2.3,12,6.3,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,Philly Fed Employment,5.3,-,11.6,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,Philly Fed New Orders,21.5,-,-0.4,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,Philly Fed Prices Paid,51.3,-,58.2,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,USDA Beef Net Export Sales,9.2,-,7.8,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,USDA Beef Gross Export Sales,11.1,-,15.7,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,USDA Corn Net Export Sales Next Year,0,-,0,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,USDA Corn Net Export Sales Total,1020.5,-,950.8,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,USDA Soybean Meal Net Export Sales Next Year,0,-,0,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,USDA Soybean Meal Net Export Sales,298.1,-,74.3,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,USDA Soybean Meal Net Export Sales Total,298.1,-,74.3,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,USDA Corn Net Export Sales,1020.5,-,950.8,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,USDA Corn Gross Export Sales,1039.9,-,967.1,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,United States-ExportSales-Soybn Oil Exp Sls Nxt Yr Net *,0,-,0,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,USDA Soybean Oil Net Export Sales,-0.9,-,1.9,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,USDA Soybean Oil Net Export Sales Total,-0.9,-,1.9,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Medium,USDA Pork Net Export Sales,23.9,-,35.5,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Medium,USDA Pork Gross Export Sales,26.8,-,39.4,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,USDA Soybean Net Export Sales Next Year,14.5,-,0.6,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,USDA Soybean Net Export Sales,1026.5,-,2268.9,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,USDA Soybean Gross Export Sales,1063.6,-,2324.4,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,USDA Soybean Net Export Sales Total,1041,-,2269.5,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,USDA Upland Cotton Net Export Sales,74.8,-,526.3,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,USDA Upland Cotton Gross Export Sales,98.3,-,535,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,USDA Wheat Net Export Sales Next Year,30,-,12.6,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,USDA Wheat Net Export Sales,493.9,-,399.9,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,USDA Wheat Gross Export Sales,603.1,-,412.2,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,USDA Wheat Net Export Sales Total,523.9,-,412.5,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,Jobless Claims 4-week Average,187,-,192.25,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Medium,Initial Jobless Claims,181,195,195,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,Continuing Jobless Claims,1683,1690,1653,2026-12-22 15:35:23
+Thu Dec 17 2026,20:30,USD,Low,Export Prices YoY,11.91,-,11.76,2026-12-22 15:35:23
+Thu Dec 17 2026,22:00,USD,Medium,Pending Home Sales Index,62.7,-,63.1,2026-12-22 15:35:23
+Thu Dec 17 2026,22:00,USD,Medium,Pending Home Sales MoM,-0.6,-0.1,-4.5,2026-12-22 15:35:23
+Thu Dec 17 2026,22:30,USD,Low,EIA Natural Gas Stocks Change,-55,-,-23,2026-12-22 15:35:23
+Thu Dec 17 2026,23:00,USD,Low,Kansas Fed Composite Index,14,-,18,2026-12-22 15:35:23
+Thu Dec 17 2026,23:00,USD,Low,Kansas Fed Manufacturing Index,20,-,23,2026-12-22 15:35:23
+Thu Dec 17 2026,23:30,USD,Medium,4-Week Bill Auction Allotted at High,11.97,-,67.44,2026-12-22 15:35:23
+Thu Dec 17 2026,23:30,USD,Medium,4-Week Bill Auction Bid-to-Cover,2.94,-,2.92,2026-12-22 15:35:23
+Thu Dec 17 2026,23:30,USD,Low,4-Week Bill Auction,4.135,-,4.105,2026-12-22 15:35:23
+Thu Dec 17 2026,23:30,USD,Medium,4-Week Bill Auction Total Accepted,-,-,-,2026-12-22 15:35:23
+Fri Dec 18 2026,00:00,USD,Low,30-Year Mortgage Rate,7.15,-,7.23,2026-12-22 15:35:23
+Fri Dec 18 2026,04:30,USD,Low,Fed Balance Sheet,6.74968,-,6.74311,2026-12-22 15:35:23
+Fri Dec 18 2026,20:30,USD,Medium,Current Account,-361.4,-320,-260,2026-12-22 15:35:23
+Fri Dec 18 2026,22:00,USD,Low,Michigan Inflation Expectations Final,3.5,-,3.7,2026-12-22 15:35:23
+Fri Dec 18 2026,22:00,USD,Low,Michigan 5 Year Inflation Expectations Final,3.2,-,3.3,2026-12-22 15:35:23
+Fri Dec 18 2026,22:00,USD,Low,Michigan Current Conditions Final,52.9,51.4,49.4,2026-12-22 15:35:23
+Fri Dec 18 2026,22:00,USD,Low,Michigan Consumer Expectations Final,58.7,58.2,52.9,2026-12-22 15:35:23
+Fri Dec 18 2026,22:00,USD,Medium,Michigan Consumer Sentiment Final,56.4,55.7,51.5,2026-12-22 15:35:23
+Fri Dec 18 2026,22:00,USD,Low,CB Leading Index MoM,-0.5,-0.1,-0.2,2026-12-22 15:35:23
+Sat Dec 19 2026,02:00,USD,Medium,Baker Hughes Gas Rig Count,126,-,126,2026-12-22 15:35:23
+Sat Dec 19 2026,02:00,USD,Low,Baker Hughes Oil Rig Count,476,-,472,2026-12-22 15:35:23
+Sat Dec 19 2026,03:00,USD,Low,Cattle Marketed,99,99.2,95,2026-12-22 15:35:23
+Sat Dec 19 2026,03:00,USD,Low,Cattle Placed on Feed,95,101.5,93,2026-12-22 15:35:23
+Sat Dec 19 2026,03:00,USD,Low,Cattle on Feed,98,99.4,99,2026-12-22 15:35:23
+Mon Dec 21 2026,20:30,USD,Medium,Chicago Fed National Activity Index,-0.15,-,0,2026-12-22 15:35:23
+Mon Dec 21 2026,23:00,USD,Low,USDA Corn Export Inspections,984.184,-,1088.284,2026-12-22 15:35:23
+Mon Dec 21 2026,23:00,USD,Low,USDA Soybean Export Inspections,1161.695,-,1287.538,2026-12-22 15:35:23
+Mon Dec 21 2026,23:00,USD,Low,USDA Wheat Export Inspections,431.977,-,398.476,2026-12-22 15:35:23
+Mon Dec 21 2026,23:30,USD,Medium,3-Month Bill Auction Allotted at High,4,-,48.07,2026-12-22 15:35:23
+Mon Dec 21 2026,23:30,USD,Medium,3-Month Bill Auction Bid-to-Cover,2.82,-,2.72,2026-12-22 15:35:23
+Mon Dec 21 2026,23:30,USD,Low,3-Month Bill Auction,4.345,-,4.28,2026-12-22 15:35:23
+Mon Dec 21 2026,23:30,USD,Medium,3-Month Bill Auction Total Accepted,-,-,-,2026-12-22 15:35:23
+Mon Dec 21 2026,23:30,USD,Medium,6-Month Bill Auction Allotted at High,10.68,-,76.63,2026-12-22 15:35:23
+Mon Dec 21 2026,23:30,USD,Medium,6-Month Bill Auction Bid-to-Cover,2.69,-,2.76,2026-12-22 15:35:23
+Mon Dec 21 2026,23:30,USD,Low,6-Month Bill Auction,4.5,-,4.435,2026-12-22 15:35:23
+Mon Dec 21 2026,23:30,USD,Medium,6-Month Bill Auction Total Accepted,89.0703,-,88.4166,2026-12-22 15:35:23
+Tue Dec 22 2026,20:15,USD,Medium,ADP Employment Change Weekly,4750,-,2750,2026-12-22 15:35:23
+Tue Dec 22 2026,20:55,USD,Low,Redbook YoY,11.6,-,9.8,2026-12-22 15:35:23
+Tue Dec 22 2026,22:00,USD,Medium,CB Consumer Confidence,92.2,102,102.4,2026-12-22 15:35:23
+Tue Dec 22 2026,22:00,USD,Low,Richmond Fed Manufacturing Shipments Index,7,-,2,2026-12-22 15:35:23
+Tue Dec 22 2026,22:00,USD,Low,Richmond Fed Composite Index,4,-,3,2026-12-22 15:35:23
+Tue Dec 22 2026,22:00,USD,Low,Richmond Fed Services Revenues Index,-8,-,-7,2026-12-22 15:35:23
+Tue Dec 22 2026,23:30,USD,Medium,52-Week Bill Auction Allotted at High,-,-,-,2026-12-22 15:35:23
+Tue Dec 22 2026,23:30,USD,Medium,52-Week Bill Auction Bid-to-Cover,-,-,-,2026-12-22 15:35:23
+Tue Dec 22 2026,23:30,USD,Low,52-Week Bill Auction,-,-,-,2026-12-22 15:35:23
+Tue Dec 22 2026,23:30,USD,Medium,52-Week Bill Auction Total Accepted,-,-,-,2026-12-22 15:35:23
+Wed Dec 23 2026,01:00,USD,Medium,5-Year TIPS Auction Allotted at High,-,-,-,2026-12-22 15:35:23
+Wed Dec 23 2026,01:00,USD,Medium,5-Year TIPS Auction Bid-to-Cover,-,-,-,2026-12-22 15:35:23
+Wed Dec 23 2026,01:00,USD,Low,5-Year TIPS Auction,-,-,-,2026-12-22 15:35:23
+Wed Dec 23 2026,01:00,USD,Medium,5-Year TIPS Auction Total Accepted,-,-,-,2026-12-22 15:35:23
+Wed Dec 23 2026,01:00,USD,Medium,20-Year Bond Auction Allotted at High,-,-,-,2026-12-22 15:35:23
+Wed Dec 23 2026,01:00,USD,Medium,20-Year Bond Auction Bid-to-Cover,-,-,-,2026-12-22 15:35:23
+Wed Dec 23 2026,01:00,USD,Low,20-Year Bond Auction,-,-,-,2026-12-22 15:35:23
+Wed Dec 23 2026,01:00,USD,Medium,20-Year Bond Auction Total Accepted,-,-,-,2026-12-22 15:35:23
+Wed Dec 23 2026,01:00,USD,Low,Money Supply,-,-,23.5328,2026-12-22 15:35:23
+Wed Dec 23 2026,04:30,USD,Low,API Cushing Number,-,-,-0.695,2026-12-22 15:35:23
+Wed Dec 23 2026,04:30,USD,Medium,API Crude Oil Stock Change,-,-0.26,-1.432,2026-12-22 15:35:23
+Wed Dec 23 2026,04:30,USD,Low,API Distillate Stocks,-,0.62,0.255,2026-12-22 15:35:23
+Wed Dec 23 2026,04:30,USD,Low,API Gasoline Stocks,-,1.81,0.495,2026-12-22 15:35:23
+Wed Dec 23 2026,04:30,USD,Low,API Heating Oil,-,-,0.398,2026-12-22 15:35:23
+Wed Dec 23 2026,04:30,USD,Low,API Crude Imports,-,-,-0.98,2026-12-22 15:35:23
+Wed Dec 23 2026,04:30,USD,Low,API Product Imports,-,-,-0.341,2026-12-22 15:35:23
+Wed Dec 23 2026,04:30,USD,Low,API Crude Runs,-,-,-0.067,2026-12-22 15:35:23
+Wed Dec 23 2026,19:00,USD,Medium,MBA 5/1 ARM Contract Rate,-,-,6.15,2026-12-22 15:35:23
+Wed Dec 23 2026,19:00,USD,Medium,MBA 5/1 ARM Effective Rate,-,-,6.56,2026-12-22 15:35:23
+Wed Dec 23 2026,19:00,USD,Medium,MBA 15-Year Mortgage Contract Rate,-,-,6.59,2026-12-22 15:35:23
+Wed Dec 23 2026,19:00,USD,Medium,MBA 15-Year Mortgage Effective Rate,-,-,6.83,2026-12-22 15:35:23
+Wed Dec 23 2026,19:00,USD,Medium,MBA 15-Year Mortgage Points,-,-,0.97,2026-12-22 15:35:23
+Wed Dec 23 2026,19:00,USD,Low,MBA Mortgage Applications,-,-,-0.9,2026-12-22 15:35:23
+Wed Dec 23 2026,19:00,USD,Medium,MBA 30-Year Mortgage Rate,-,-,7.32,2026-12-22 15:35:23
+Wed Dec 23 2026,19:00,USD,Low,MBA Mortgage Market Index,-,-,200.9,2026-12-22 15:35:23
+Wed Dec 23 2026,19:00,USD,Low,MBA Purchase Index,-,-,148.7,2026-12-22 15:35:23
+Wed Dec 23 2026,19:00,USD,Low,MBA Mortgage Refinance Index,-,-,502.7,2026-12-22 15:35:23
+Wed Dec 23 2026,19:00,USD,Medium,MBA 5/1 ARM Points,-,-,1.1,2026-12-22 15:35:23
+Wed Dec 23 2026,20:00,USD,Low,Building Permits Final,-,-,1.297,2026-12-22 15:35:23
+Wed Dec 23 2026,20:00,USD,Low,Building Permits MoM Final,-,-,-7.2,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,Real Personal Spending MoM,-,-,0,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,High,Personal Spending MoM,-,0.3,0.3,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Medium,PCE Services Prices ex Energy & Housing MoM,-,-,0.3,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Medium,"PCE Prices ex Food, Energy & Housing MoM",-,-,0.3,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,Core PCE Price Index YoY,-,3.4,3.3,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Medium,PCE Price Index MoM,-,0.1,0.3,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,High,Core PCE Price Index MoM,-,0.2,0.3,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Medium,PCE Price Index YoY,-,3.7,3.8,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,High,Personal Income MoM,-,0.3,0.7,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,Corporate Profits QoQ Final,-,-,7.7,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,Core PCE Prices QoQ Final,-,2.5,3.3,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Medium,GDP Price Index QoQ Final,-,1.9,6.1,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,High,GDP Growth Rate QoQ Final,-,4.3,2.2,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,GDP Sales QoQ Final,-,2.6,2.8,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,Real Consumer Spending QoQ Final,-,-,3.8,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,PCE Prices QoQ Final,-,2.1,5,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Medium,"PCE Prices ex Food, Energy & Housing QoQ Final",-,-,3.1,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Medium,PCE Services Prices ex Energy & Housing QoQ Final,-,-,3.6,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,Durable Goods Orders ex Defense MoM,-,-,0.4,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,High,Durable Goods Orders MoM,-,-0.6,0.2,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Medium,Durable Goods Orders Ex Transp MoM,-,0.5,0.5,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,Non Defense Goods Orders Ex Air,-,0.7,1.2,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,USDA Beef Net Export Sales,-,-,9.2,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,USDA Beef Gross Export Sales,-,-,11.1,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,USDA Corn Net Export Sales Next Year,-,-,0,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,USDA Corn Net Export Sales Total,-,-,1020.5,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,USDA Soybean Meal Net Export Sales Next Year,-,-,0,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,USDA Soybean Meal Net Export Sales,-,-,298.1,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,USDA Soybean Meal Net Export Sales Total,-,-,298.1,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,USDA Corn Net Export Sales,-,-,1020.5,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,USDA Corn Gross Export Sales,-,-,1039.9,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,United States-ExportSales-Soybn Oil Exp Sls Nxt Yr Net *,-,-,0,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,USDA Soybean Oil Net Export Sales,-,-,-0.9,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,USDA Soybean Oil Net Export Sales Total,-,-,-0.9,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Medium,USDA Pork Net Export Sales,-,-,23.9,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Medium,USDA Pork Gross Export Sales,-,-,26.8,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,USDA Soybean Net Export Sales Next Year,-,-,14.5,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,USDA Soybean Net Export Sales,-,-,1026.5,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,USDA Soybean Gross Export Sales,-,-,1063.6,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,USDA Soybean Net Export Sales Total,-,-,1041,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,USDA Upland Cotton Net Export Sales,-,-,74.8,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,USDA Upland Cotton Gross Export Sales,-,-,98.3,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,USDA Wheat Net Export Sales Next Year,-,-,30,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,USDA Wheat Net Export Sales,-,-,493.9,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,USDA Wheat Gross Export Sales,-,-,603.1,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,USDA Wheat Net Export Sales Total,-,-,523.9,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,Jobless Claims 4-week Average,-,-,187,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Medium,Initial Jobless Claims,-,190,181,2026-12-22 15:35:23
+Wed Dec 23 2026,20:30,USD,Low,Continuing Jobless Claims,-,1680,1683,2026-12-22 15:35:23
+Wed Dec 23 2026,22:00,USD,Low,Dallas Fed Trimmed Mean PCE,-,-,2.8,2026-12-22 15:35:23
+Wed Dec 23 2026,22:00,USD,Medium,New Home Sales,-,0.65,0.701,2026-12-22 15:35:23
+Wed Dec 23 2026,22:00,USD,Medium,New Home Sales MoM,-,-,14.2,2026-12-22 15:35:23
+Wed Dec 23 2026,22:30,USD,Medium,EIA Ethanol Production,1205,-,1205,2026-12-22 15:35:23
+Wed Dec 23 2026,22:30,USD,Medium,EIA Ethanol Stocks,24121,-,24121,2026-12-22 15:35:23
+Wed Dec 23 2026,22:30,USD,Low,EIA Cushing Crude Oil Stocks Change,-,-,-0.257,2026-12-22 15:35:23
+Wed Dec 23 2026,22:30,USD,Low,EIA Crude Oil Imports Change,-,-,-1.69,2026-12-22 15:35:23
+Wed Dec 23 2026,22:30,USD,Low,EIA Refinery Crude Runs Change,-,-,-0.272,2026-12-22 15:35:23
+Wed Dec 23 2026,22:30,USD,Low,EIA Distillate Fuel Production Change,-,-,0.024,2026-12-22 15:35:23
+Wed Dec 23 2026,22:30,USD,Low,EIA Gasoline Production Change,-,-,-0.022,2026-12-22 15:35:23
+Wed Dec 23 2026,22:30,USD,Medium,EIA Crude Oil Stocks Change,-,-0.26,-2.074,2026-12-22 15:35:23
+Wed Dec 23 2026,22:30,USD,Low,EIA Distillate Stocks Change,-,0.62,0.637,2026-12-22 15:35:23
+Wed Dec 23 2026,22:30,USD,Medium,EIA Gasoline Stocks Change,-,1.81,3.109,2026-12-22 15:35:23
+Wed Dec 23 2026,22:30,USD,Low,EIA Heating Oil Stocks Change,-,-,0.159,2026-12-22 15:35:23
+Wed Dec 23 2026,22:30,USD,Low,United States-EIA OIL STOCKS-EIA Weekly Rfg Stocks*,-,-,0.001,2026-12-22 15:35:23
+Wed Dec 23 2026,22:30,USD,Low,EIA Product Imports Change,-,-,-0.195,2026-12-22 15:35:23
+Wed Dec 23 2026,22:30,USD,Low,EIA Refinery Utilization Change,-,-0.2,-0.8,2026-12-22 15:35:23
+Wed Dec 23 2026,22:30,USD,Medium,EIA Crude Oil Exports Change,-,-,0.746,2026-12-22 15:35:23
+Wed Dec 23 2026,23:30,USD,Medium,2-Year FRN Auction Allotted at High,-,-,-,2026-12-22 15:35:23
+Wed Dec 23 2026,23:30,USD,Medium,2-Year FRN Auction Bid-to-Cover,-,-,-,2026-12-22 15:35:23
+Wed Dec 23 2026,23:30,USD,Low,2-Year FRN Auction,-,-,-,2026-12-22 15:35:23
+Wed Dec 23 2026,23:30,USD,Medium,2-Year FRN Auction Total Accepted,-,-,-,2026-12-22 15:35:23
+Thu Dec 24 2026,00:00,USD,Low,EIA Natural Gas Stocks Change,-,-,-55,2026-12-22 15:35:23
+Thu Dec 24 2026,02:00,USD,Medium,Baker Hughes Gas Rig Count,-,-,126,2026-12-22 15:35:23
+Thu Dec 24 2026,02:00,USD,Low,Baker Hughes Oil Rig Count,-,-,476,2026-12-22 15:35:23
+Thu Dec 24 2026,03:00,USD,Low,Quarterly Hogs and Pigs Inventory,-,-,-,2026-12-22 15:35:23
+Thu Dec 24 2026,03:00,USD,Low,Cold Storage Beef Stocks,-,-,420.851,2026-12-22 15:35:23
+Thu Dec 24 2026,03:00,USD,Low,Cold Storage Frozen Orange Juice Stocks,-,-,0.48,2026-12-22 15:35:23
+Thu Dec 24 2026,03:00,USD,Low,Cold Storage Pork Belly Stocks,-,-,20.938,2026-12-22 15:35:23
+Thu Dec 24 2026,23:30,USD,Medium,4-Week Bill Auction Allotted at High,-,-,-,2026-12-22 15:35:23
+Thu Dec 24 2026,23:30,USD,Medium,4-Week Bill Auction Bid-to-Cover,-,-,-,2026-12-22 15:35:23
+Thu Dec 24 2026,23:30,USD,Low,4-Week Bill Auction,-,-,-,2026-12-22 15:35:23
+Thu Dec 24 2026,23:30,USD,Medium,4-Week Bill Auction Total Accepted,-,-,-,2026-12-22 15:35:23
+Fri Dec 25 2026,00:00,USD,Low,30-Year Mortgage Rate,-,-,7.15,2026-12-22 15:35:23
+Mon Dec 28 2026,20:30,USD,Medium,Retail Inventories Ex Autos MoM Adv,-,-,0.6,2026-12-22 15:35:23
+Mon Dec 28 2026,20:30,USD,Medium,Wholesale Inventories MoM Adv,-,-,0.9,2026-12-22 15:35:23
+Mon Dec 28 2026,20:30,USD,Medium,Goods Trade Balance Adv,-,-146.4,-149.5,2026-12-22 15:35:23
+Mon Dec 28 2026,22:30,USD,Medium,Dallas Fed Manufacturing Index,-,-,6.8,2026-12-22 15:35:23
+Mon Dec 28 2026,23:00,USD,Low,USDA Corn Export Inspections,-,-,984.184,2026-12-22 15:35:23
+Mon Dec 28 2026,23:00,USD,Low,USDA Soybean Export Inspections,-,-,1161.695,2026-12-22 15:35:23
+Mon Dec 28 2026,23:00,USD,Low,USDA Wheat Export Inspections,-,-,431.977,2026-12-22 15:35:23
+Mon Dec 28 2026,23:30,USD,Medium,3-Month Bill Auction Allotted at High,-,-,-,2026-12-22 15:35:23
+Mon Dec 28 2026,23:30,USD,Medium,3-Month Bill Auction Bid-to-Cover,-,-,-,2026-12-22 15:35:23
+Mon Dec 28 2026,23:30,USD,Low,3-Month Bill Auction,-,-,-,2026-12-22 15:35:23
+Mon Dec 28 2026,23:30,USD,Medium,3-Month Bill Auction Total Accepted,-,-,-,2026-12-22 15:35:23
+Mon Dec 28 2026,23:30,USD,Medium,6-Month Bill Auction Allotted at High,-,-,-,2026-12-22 15:35:23
+Mon Dec 28 2026,23:30,USD,Medium,6-Month Bill Auction Bid-to-Cover,-,-,-,2026-12-22 15:35:23
+Mon Dec 28 2026,23:30,USD,Low,6-Month Bill Auction,-,-,-,2026-12-22 15:35:23
+Mon Dec 28 2026,23:30,USD,Medium,6-Month Bill Auction Total Accepted,-,-,-,2026-12-22 15:35:23
+Tue Dec 29 2026,01:00,USD,Medium,2-Year Note Auction Allotted at High,-,-,-,2026-12-22 15:35:23
+Tue Dec 29 2026,01:00,USD,Medium,2-Year Note Auction Bid-to-Cover,-,-,-,2026-12-22 15:35:23
+Tue Dec 29 2026,01:00,USD,Low,2-Year Note Auction,-,-,-,2026-12-22 15:35:23
+Tue Dec 29 2026,01:00,USD,Medium,2-Year Note Auction Total Accepted,-,-,-,2026-12-22 15:35:23
+Tue Dec 29 2026,01:00,USD,Medium,5-Year Note Auction Allotted at High,-,-,-,2026-12-22 15:35:23
+Tue Dec 29 2026,01:00,USD,Medium,5-Year Note Auction Bid-to-Cover,-,-,-,2026-12-22 15:35:23
+Tue Dec 29 2026,01:00,USD,Low,5-Year Note Auction,-,-,-,2026-12-22 15:35:23
+Tue Dec 29 2026,01:00,USD,Medium,5-Year Note Auction Total Accepted,-,-,-,2026-12-22 15:35:23
+Tue Dec 29 2026,04:30,USD,Low,Fed Balance Sheet,-,-,6.74968,2026-12-22 15:35:23
+Tue Dec 29 2026,20:55,USD,Low,Redbook YoY,-,-,11.6,2026-12-22 15:35:23
+Tue Dec 29 2026,21:00,USD,Low,House Price Index,-,-,444.4,2026-12-22 15:35:23
+Tue Dec 29 2026,21:00,USD,Low,House Price Index MoM,-,-,0,2026-12-22 15:35:23
+Tue Dec 29 2026,21:00,USD,Low,House Price Index YoY,-,-,2.5,2026-12-22 15:35:23
+Tue Dec 29 2026,21:00,USD,Low,S&P/Case-Shiller Home Price MoM,-,-,-0.5,2026-12-22 15:35:23
+Tue Dec 29 2026,21:00,USD,Medium,S&P/Case-Shiller 20-City Home Price MoM s.a,-,0.1,0.1,2026-12-22 15:35:23
+Tue Dec 29 2026,21:00,USD,Medium,S&P/Case-Shiller Home Price YoY,-,2.4,2.6,2026-12-22 15:35:23
+Tue Dec 29 2026,22:30,USD,Low,Dallas Fed Services Revenues Index,-,-,4.5,2026-12-22 15:35:23
+Tue Dec 29 2026,22:30,USD,Low,Dallas Fed Services Index,-,-,-2.1,2026-12-22 15:35:23
+Wed Dec 30 2026,01:00,USD,Medium,7-Year Note Auction Allotted at High,-,-,-,2026-12-22 15:35:23
+Wed Dec 30 2026,01:00,USD,Medium,7-Year Note Auction Bid-to-Cover,-,-,-,2026-12-22 15:35:23
+Wed Dec 30 2026,01:00,USD,Low,7-Year Note Auction,-,-,-,2026-12-22 15:35:23
+Wed Dec 30 2026,01:00,USD,Medium,7-Year Note Auction Total Accepted,-,-,-,2026-12-22 15:35:23
+Wed Dec 30 2026,04:30,USD,Low,API Cushing Number,-,-,-,2026-12-22 15:35:23
+Wed Dec 30 2026,04:30,USD,Medium,API Crude Oil Stock Change,-,-,-,2026-12-22 15:35:23
+Wed Dec 30 2026,04:30,USD,Low,API Distillate Stocks,-,-,-,2026-12-22 15:35:23
+Wed Dec 30 2026,04:30,USD,Low,API Gasoline Stocks,-,-,-,2026-12-22 15:35:23
+Wed Dec 30 2026,04:30,USD,Low,API Heating Oil,-,-,-,2026-12-22 15:35:23
+Wed Dec 30 2026,04:30,USD,Low,API Crude Imports,-,-,-,2026-12-22 15:35:23
+Wed Dec 30 2026,04:30,USD,Low,API Product Imports,-,-,-,2026-12-22 15:35:23
+Wed Dec 30 2026,04:30,USD,Low,API Crude Runs,-,-,-,2026-12-22 15:35:23
