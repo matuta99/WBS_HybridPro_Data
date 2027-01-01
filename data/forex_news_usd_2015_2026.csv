@@ -1,211 +1,229 @@
 Date,Time,Currency,Impact,Event,Actual,Forecast,Previous,Scrape_Time
-Thu Dec 24 2026,22:00,USD,Medium,4-Week Bill Auction Allotted at High,81.32,-,11.97,2026-12-31 22:15:41
-Thu Dec 24 2026,22:00,USD,Medium,4-Week Bill Auction Bid-to-Cover,2.89,-,2.94,2026-12-31 22:15:41
-Thu Dec 24 2026,22:00,USD,Low,4-Week Bill Auction,4.165,-,4.135,2026-12-31 22:15:41
-Thu Dec 24 2026,22:00,USD,Medium,4-Week Bill Auction Total Accepted,-,-,-,2026-12-31 22:15:41
-Fri Dec 25 2026,00:00,USD,Low,30-Year Mortgage Rate,7.21,-,7.15,2026-12-31 22:15:41
-Mon Dec 28 2026,20:30,USD,Medium,Retail Inventories Ex Autos MoM Adv,-0.3,-,0.6,2026-12-31 22:15:41
-Mon Dec 28 2026,20:30,USD,Medium,Wholesale Inventories MoM Adv,0.2,-,0.9,2026-12-31 22:15:41
-Mon Dec 28 2026,20:30,USD,Medium,Goods Trade Balance Adv,-162.7,-147.2,-149.5,2026-12-31 22:15:41
-Mon Dec 28 2026,22:30,USD,Medium,Dallas Fed Manufacturing Index,-1.9,-,6.8,2026-12-31 22:15:41
-Mon Dec 28 2026,23:00,USD,Low,USDA Corn Export Inspections,1160.779,-,996.487,2026-12-31 22:15:41
-Mon Dec 28 2026,23:00,USD,Low,USDA Soybean Export Inspections,1513.323,-,1242.074,2026-12-31 22:15:41
-Mon Dec 28 2026,23:00,USD,Low,USDA Wheat Export Inspections,225.027,-,435.401,2026-12-31 22:15:41
-Mon Dec 28 2026,23:30,USD,Medium,6-Month Bill Auction Allotted at High,74.74,-,10.68,2026-12-31 22:15:41
-Mon Dec 28 2026,23:30,USD,Medium,6-Month Bill Auction Bid-to-Cover,3.02,-,2.69,2026-12-31 22:15:41
-Mon Dec 28 2026,23:30,USD,Low,6-Month Bill Auction,4.51,-,4.5,2026-12-31 22:15:41
-Mon Dec 28 2026,23:30,USD,Medium,6-Month Bill Auction Total Accepted,89.6544,-,89.0703,2026-12-31 22:15:41
-Mon Dec 28 2026,23:30,USD,Medium,2-Year Note Auction Allotted at High,82,-,74.54,2026-12-31 22:15:41
-Mon Dec 28 2026,23:30,USD,Medium,2-Year Note Auction Bid-to-Cover,2.47,-,2.65,2026-12-31 22:15:41
-Mon Dec 28 2026,23:30,USD,Low,2-Year Note Auction,4.864,-,4.7,2026-12-31 22:15:41
-Mon Dec 28 2026,23:30,USD,Medium,2-Year Note Auction Total Accepted,69,-,69.0001,2026-12-31 22:15:41
-Tue Dec 29 2026,01:00,USD,Medium,5-Year Note Auction Allotted at High,49.19,-,63.47,2026-12-31 22:15:41
-Tue Dec 29 2026,01:00,USD,Medium,5-Year Note Auction Bid-to-Cover,2.26,-,2.37,2026-12-31 22:15:41
-Tue Dec 29 2026,01:00,USD,Low,5-Year Note Auction,4.888,-,4.719,2026-12-31 22:15:41
-Tue Dec 29 2026,01:00,USD,Medium,5-Year Note Auction Total Accepted,70,-,70,2026-12-31 22:15:41
-Tue Dec 29 2026,01:00,USD,Medium,3-Month Bill Auction Allotted at High,4.86,-,4,2026-12-31 22:15:41
-Tue Dec 29 2026,01:00,USD,Medium,3-Month Bill Auction Bid-to-Cover,2.92,-,2.82,2026-12-31 22:15:41
-Tue Dec 29 2026,01:00,USD,Low,3-Month Bill Auction,4.365,-,4.345,2026-12-31 22:15:41
-Tue Dec 29 2026,01:00,USD,Medium,3-Month Bill Auction Total Accepted,-,-,-,2026-12-31 22:15:41
-Tue Dec 29 2026,04:30,USD,Low,Fed Balance Sheet,6.75806,-,6.74968,2026-12-31 22:15:41
-Tue Dec 29 2026,20:55,USD,Low,Redbook YoY,12.1,-,11.6,2026-12-31 22:15:41
-Tue Dec 29 2026,21:00,USD,Low,House Price Index,441.9,-,444.6,2026-12-31 22:15:41
-Tue Dec 29 2026,21:00,USD,Low,House Price Index MoM,-0.6,-,0.1,2026-12-31 22:15:41
-Tue Dec 29 2026,21:00,USD,Low,House Price Index YoY,1.5,-,2.6,2026-12-31 22:15:41
-Tue Dec 29 2026,21:00,USD,Low,S&P/Case-Shiller Home Price MoM,-0.4,-,-0.6,2026-12-31 22:15:41
-Tue Dec 29 2026,21:00,USD,Medium,S&P/Case-Shiller 20-City Home Price MoM s.a,0.2,0.1,0.1,2026-12-31 22:15:41
-Tue Dec 29 2026,21:00,USD,Medium,S&P/Case-Shiller Home Price YoY,2.4,2.4,2.6,2026-12-31 22:15:41
-Tue Dec 29 2026,22:30,USD,Low,Dallas Fed Services Revenues Index,3,-,4.5,2026-12-31 22:15:41
-Tue Dec 29 2026,22:30,USD,Low,Dallas Fed Services Index,-3.5,-,-2.1,2026-12-31 22:15:41
-Wed Dec 30 2026,01:00,USD,Medium,7-Year Note Auction Allotted at High,88.76,-,41.41,2026-12-31 22:15:41
-Wed Dec 30 2026,01:00,USD,Medium,7-Year Note Auction Bid-to-Cover,2.3,-,2.43,2026-12-31 22:15:41
-Wed Dec 30 2026,01:00,USD,Low,7-Year Note Auction,4.985,-,4.708,2026-12-31 22:15:41
-Wed Dec 30 2026,01:00,USD,Medium,7-Year Note Auction Total Accepted,44,-,44.0001,2026-12-31 22:15:41
-Wed Dec 30 2026,04:30,USD,Low,API Cushing Number,-0.411,-,1.734,2026-12-31 22:15:41
-Wed Dec 30 2026,04:30,USD,Medium,API Crude Oil Stock Change,8.508,-0.45,2.484,2026-12-31 22:15:41
-Wed Dec 30 2026,04:30,USD,Low,API Distillate Stocks,1.127,2.1,3.798,2026-12-31 22:15:41
-Wed Dec 30 2026,04:30,USD,Low,API Gasoline Stocks,-2.066,3.085,4.056,2026-12-31 22:15:41
-Wed Dec 30 2026,04:30,USD,Low,API Heating Oil,-0.565,-,0.223,2026-12-31 22:15:41
-Wed Dec 30 2026,04:30,USD,Low,API Crude Imports,-0.32,-,0.556,2026-12-31 22:15:41
-Wed Dec 30 2026,04:30,USD,Low,API Product Imports,0.041,-,0.246,2026-12-31 22:15:41
-Wed Dec 30 2026,04:30,USD,Low,API Crude Runs,0.014,-,-0.06,2026-12-31 22:15:41
-Wed Dec 30 2026,21:45,USD,Medium,Chicago PMI,53.9,56,57.4,2026-12-31 22:15:41
-Wed Dec 30 2026,22:30,USD,Medium,EIA Ethanol Production,1125,-,1190,2026-12-31 22:15:41
-Wed Dec 30 2026,22:30,USD,Medium,EIA Ethanol Stocks,25288,-,24580,2026-12-31 22:15:41
-Wed Dec 30 2026,22:30,USD,Low,EIA Cushing Crude Oil Stocks Change,-0.039,-,1.218,2026-12-31 22:15:41
-Wed Dec 30 2026,22:30,USD,Low,EIA Crude Oil Imports Change,-0.335,-,1.276,2026-12-31 22:15:41
-Wed Dec 30 2026,22:30,USD,Low,EIA Refinery Crude Runs Change,-0.225,-,0.313,2026-12-31 22:15:41
-Wed Dec 30 2026,22:30,USD,Low,EIA Distillate Fuel Production Change,-0.028,-,0.027,2026-12-31 22:15:41
-Wed Dec 30 2026,22:30,USD,Low,EIA Gasoline Production Change,0.096,-,0.039,2026-12-31 22:15:41
-Wed Dec 30 2026,22:30,USD,Medium,EIA Crude Oil Stocks Change,4.96,-0.45,0.828,2026-12-31 22:15:41
-Wed Dec 30 2026,22:30,USD,Low,EIA Distillate Stocks Change,4.383,2.1,1.661,2026-12-31 22:15:41
-Wed Dec 30 2026,22:30,USD,Medium,EIA Gasoline Stocks Change,-0.463,3.085,0.877,2026-12-31 22:15:41
-Wed Dec 30 2026,22:30,USD,Low,EIA Heating Oil Stocks Change,-0.785,-,0.438,2026-12-31 22:15:41
-Wed Dec 30 2026,22:30,USD,Low,United States-EIA OIL STOCKS-EIA Weekly Rfg Stocks*,0.003,-,1190,2026-12-31 22:15:41
-Wed Dec 30 2026,22:30,USD,Low,EIA Product Imports Change,0.045,-,0.04,2026-12-31 22:15:41
-Wed Dec 30 2026,22:30,USD,Low,EIA Refinery Utilization Change,-0.9,-0.1,1.3,2026-12-31 22:15:41
-Wed Dec 30 2026,22:30,USD,Medium,EIA Crude Oil Exports Change,-0.085,-,-0.323,2026-12-31 22:15:41
-Thu Dec 31 2026,02:00,USD,Medium,Baker Hughes Gas Rig Count,127,-,127,2026-12-31 22:15:41
-Thu Dec 31 2026,02:00,USD,Low,Baker Hughes Oil Rig Count,477,-,477,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,USDA Beef Net Export Sales,-6.4,-,9.6,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,USDA Beef Gross Export Sales,16.2,-,14.2,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,USDA Corn Net Export Sales Next Year,22.4,-,0,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,USDA Corn Net Export Sales Total,1343.8,-,2038.1,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,USDA Soybean Meal Net Export Sales Next Year,0,-,0,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,USDA Soybean Meal Net Export Sales,285.3,-,455.8,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,USDA Soybean Meal Net Export Sales Total,285.3,-,455.8,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,USDA Corn Net Export Sales,1321.4,-,2038.1,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,USDA Corn Gross Export Sales,1335.9,-,2092.8,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,United States-ExportSales-Soybn Oil Exp Sls Nxt Yr Net *,0,-,0,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,USDA Soybean Oil Net Export Sales,5.2,-,2.2,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,USDA Soybean Oil Net Export Sales Total,5.2,-,2.2,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Medium,USDA Pork Net Export Sales,15.4,-,-28,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Medium,USDA Pork Gross Export Sales,20.5,-,27.3,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,USDA Soybean Net Export Sales Next Year,12.5,-,9,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,USDA Soybean Net Export Sales,1127.9,-,421.6,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,USDA Soybean Gross Export Sales,1142.7,-,455.5,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,USDA Soybean Net Export Sales Total,1140.4,-,430.6,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,USDA Upland Cotton Net Export Sales,24.4,-,55.7,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,USDA Upland Cotton Gross Export Sales,55.7,-,109.4,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,USDA Wheat Net Export Sales Next Year,0,-,34,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,USDA Wheat Net Export Sales,300.7,-,458.8,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,USDA Wheat Gross Export Sales,337.7,-,461.4,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,USDA Wheat Net Export Sales Total,300.7,-,492.8,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,Jobless Claims 4-week Average,186.25,-,184.5,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Medium,Initial Jobless Claims,188,190,182,2026-12-31 22:15:41
-Thu Dec 31 2026,20:30,USD,Low,Continuing Jobless Claims,1637,1679,1638,2026-12-31 22:15:41
-Thu Dec 31 2026,22:00,USD,Medium,4-Week Bill Auction Allotted at High,99.23,-,81.32,2026-12-31 22:15:41
-Thu Dec 31 2026,22:00,USD,Medium,4-Week Bill Auction Bid-to-Cover,2.99,-,2.89,2026-12-31 22:15:41
-Thu Dec 31 2026,22:00,USD,Low,4-Week Bill Auction,4.18,-,4.165,2026-12-31 22:15:41
-Thu Dec 31 2026,22:00,USD,Medium,4-Week Bill Auction Total Accepted,97.7934,-,96.8712,2026-12-31 22:15:41
-Thu Dec 31 2026,22:30,USD,Low,EIA Natural Gas Stocks Change,-79,-,-101,2026-12-31 22:15:41
-Fri Jan 1 2027,00:00,USD,Low,30-Year Mortgage Rate,7.25,-,7.21,2026-12-31 22:15:41
-Fri Jan 1 2027,04:30,USD,Low,Fed Balance Sheet,6.75064,-,6.75806,2026-12-31 22:15:41
-Fri Jan 1 2027,22:00,USD,Medium,Truck Sales,-,-,13.28,2026-12-31 22:15:41
-Fri Jan 1 2027,22:00,USD,Medium,Car Sales,-,-,2.43,2026-12-31 22:15:41
-Mon Jan 4 2027,21:45,USD,Low,S&P Global Manufacturing PMI Final,-,-,-,2026-12-31 22:15:41
-Mon Jan 4 2027,22:00,USD,Low,Construction Spending MoM,-,0.4,1.7,2026-12-31 22:15:41
-Mon Jan 4 2027,23:00,USD,Low,USDA Corn Export Inspections,-,-,1160.779,2026-12-31 22:15:41
-Mon Jan 4 2027,23:00,USD,Low,USDA Soybean Export Inspections,-,-,1513.323,2026-12-31 22:15:41
-Mon Jan 4 2027,23:00,USD,Low,USDA Wheat Export Inspections,-,-,225.027,2026-12-31 22:15:41
-Mon Jan 4 2027,23:30,USD,Medium,3-Month Bill Auction Allotted at High,-,-,-,2026-12-31 22:15:41
-Mon Jan 4 2027,23:30,USD,Medium,3-Month Bill Auction Bid-to-Cover,-,-,-,2026-12-31 22:15:41
-Mon Jan 4 2027,23:30,USD,Low,3-Month Bill Auction,-,-,-,2026-12-31 22:15:41
-Mon Jan 4 2027,23:30,USD,Medium,3-Month Bill Auction Total Accepted,-,-,-,2026-12-31 22:15:41
-Mon Jan 4 2027,23:30,USD,Medium,6-Month Bill Auction Allotted at High,-,-,-,2026-12-31 22:15:41
-Mon Jan 4 2027,23:30,USD,Medium,6-Month Bill Auction Bid-to-Cover,-,-,-,2026-12-31 22:15:41
-Mon Jan 4 2027,23:30,USD,Low,6-Month Bill Auction,-,-,-,2026-12-31 22:15:41
-Mon Jan 4 2027,23:30,USD,Medium,6-Month Bill Auction Total Accepted,-,-,-,2026-12-31 22:15:41
-Tue Jan 5 2027,22:00,USD,High,JOLTs Job Openings,-,7.74,7.739,2026-12-31 22:15:41
-Tue Jan 5 2027,22:00,USD,Medium,ISM Manufacturing Employment,-,-,54.2,2026-12-31 22:15:41
-Tue Jan 5 2027,22:00,USD,Low,ISM Manufacturing New Orders,-,-,56.9,2026-12-31 22:15:41
-Tue Jan 5 2027,22:00,USD,Low,ISM Manufacturing Prices,-,69.3,70.2,2026-12-31 22:15:41
-Tue Jan 5 2027,22:00,USD,High,ISM Manufacturing PMI,-,55,55.4,2026-12-31 22:15:41
-Tue Jan 5 2027,22:00,USD,Low,JOLTs Job Quits,-,-,3.3,2026-12-31 22:15:41
-Wed Jan 6 2027,04:30,USD,Low,API Cushing Number,-,-,-0.411,2026-12-31 22:15:41
-Wed Jan 6 2027,04:30,USD,Medium,API Crude Oil Stock Change,-,-,8.508,2026-12-31 22:15:41
-Wed Jan 6 2027,04:30,USD,Low,API Distillate Stocks,-,-,1.127,2026-12-31 22:15:41
-Wed Jan 6 2027,04:30,USD,Low,API Gasoline Stocks,-,-,-2.066,2026-12-31 22:15:41
-Wed Jan 6 2027,04:30,USD,Low,API Heating Oil,-,-,-0.565,2026-12-31 22:15:41
-Wed Jan 6 2027,04:30,USD,Low,API Crude Imports,-,-,-0.32,2026-12-31 22:15:41
-Wed Jan 6 2027,04:30,USD,Low,API Product Imports,-,-,0.041,2026-12-31 22:15:41
-Wed Jan 6 2027,04:30,USD,Low,API Crude Runs,-,-,0.014,2026-12-31 22:15:41
-Wed Jan 6 2027,19:00,USD,Medium,MBA 5/1 ARM Contract Rate,-,-,6.39,2026-12-31 22:15:41
-Wed Jan 6 2027,19:00,USD,Medium,MBA 5/1 ARM Effective Rate,-,-,6.68,2026-12-31 22:15:41
-Wed Jan 6 2027,19:00,USD,Medium,MBA 15-Year Mortgage Contract Rate,-,-,6.66,2026-12-31 22:15:41
-Wed Jan 6 2027,19:00,USD,Medium,MBA 15-Year Mortgage Effective Rate,-,-,6.91,2026-12-31 22:15:41
-Wed Jan 6 2027,19:00,USD,Medium,MBA 15-Year Mortgage Points,-,-,0.99,2026-12-31 22:15:41
-Wed Jan 6 2027,19:00,USD,Low,MBA Mortgage Applications,-,-,-6,2026-12-31 22:15:41
-Wed Jan 6 2027,19:00,USD,Medium,MBA 30-Year Mortgage Rate,-,-,7.3,2026-12-31 22:15:41
-Wed Jan 6 2027,19:00,USD,Low,MBA Mortgage Market Index,-,-,188.9,2026-12-31 22:15:41
-Wed Jan 6 2027,19:00,USD,Low,MBA Purchase Index,-,-,139.9,2026-12-31 22:15:41
-Wed Jan 6 2027,19:00,USD,Low,MBA Mortgage Refinance Index,-,-,477.6,2026-12-31 22:15:41
-Wed Jan 6 2027,19:00,USD,Medium,MBA 5/1 ARM Points,-,-,0.8,2026-12-31 22:15:41
-Wed Jan 6 2027,20:15,USD,Medium,ADP Employment Change,-,43,76,2026-12-31 22:15:41
-Wed Jan 6 2027,21:45,USD,Low,S&P Global Services PMI Final,-,-,-,2026-12-31 22:15:41
-Wed Jan 6 2027,21:45,USD,Low,S&P Global Composite PMI Final,-,-,-,2026-12-31 22:15:41
-Wed Jan 6 2027,22:30,USD,Medium,EIA Ethanol Production,1125,-,1125,2026-12-31 22:15:41
-Wed Jan 6 2027,22:30,USD,Medium,EIA Ethanol Stocks,-,-,25288,2026-12-31 22:15:41
-Wed Jan 6 2027,22:30,USD,Low,EIA Cushing Crude Oil Stocks Change,-,-,-0.039,2026-12-31 22:15:41
-Wed Jan 6 2027,22:30,USD,Low,EIA Crude Oil Imports Change,-,-,-0.335,2026-12-31 22:15:41
-Wed Jan 6 2027,22:30,USD,Low,EIA Refinery Crude Runs Change,-,-,-0.225,2026-12-31 22:15:41
-Wed Jan 6 2027,22:30,USD,Low,EIA Distillate Fuel Production Change,-,-,-0.028,2026-12-31 22:15:41
-Wed Jan 6 2027,22:30,USD,Low,EIA Gasoline Production Change,-,-,0.096,2026-12-31 22:15:41
-Wed Jan 6 2027,22:30,USD,Medium,EIA Crude Oil Stocks Change,-,-,4.96,2026-12-31 22:15:41
-Wed Jan 6 2027,22:30,USD,Low,EIA Distillate Stocks Change,-,-,4.383,2026-12-31 22:15:41
-Wed Jan 6 2027,22:30,USD,Medium,EIA Gasoline Stocks Change,-,-,-0.463,2026-12-31 22:15:41
-Wed Jan 6 2027,22:30,USD,Low,EIA Heating Oil Stocks Change,-,-,-0.785,2026-12-31 22:15:41
-Wed Jan 6 2027,22:30,USD,Low,United States-EIA OIL STOCKS-EIA Weekly Rfg Stocks*,-,-,0.003,2026-12-31 22:15:41
-Wed Jan 6 2027,22:30,USD,Low,EIA Product Imports Change,-,-,0.045,2026-12-31 22:15:41
-Wed Jan 6 2027,22:30,USD,Low,EIA Refinery Utilization Change,-,-,-0.9,2026-12-31 22:15:41
-Wed Jan 6 2027,22:30,USD,Medium,EIA Crude Oil Exports Change,-,-,-0.085,2026-12-31 22:15:41
-Thu Jan 7 2027,00:00,USD,Medium,Overall Comprehensive Risk,-,-,7.68,2026-12-31 22:15:41
-Thu Jan 7 2027,17:30,USD,Low,Challenger Job Cuts,-,-,75.321,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,Jobless Claims 4-week Average,-,-,186.25,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Medium,Initial Jobless Claims,-,-,188,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,Continuing Jobless Claims,-,-,1637,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Medium,Goods Trade Balance,-,-,-149.68,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Medium,Balance of Trade,-,-118.8,-120.3,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,USDA Beef Net Export Sales,-,-,-6.4,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,USDA Beef Gross Export Sales,-,-,16.2,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,USDA Corn Net Export Sales Next Year,-,-,22.4,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,USDA Corn Net Export Sales Total,-,-,1343.8,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,USDA Soybean Meal Net Export Sales Next Year,-,-,0,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,USDA Soybean Meal Net Export Sales,-,-,285.3,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,USDA Soybean Meal Net Export Sales Total,-,-,285.3,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,USDA Corn Net Export Sales,-,-,1321.4,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,USDA Corn Gross Export Sales,-,-,1335.9,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,United States-ExportSales-Soybn Oil Exp Sls Nxt Yr Net *,-,-,0,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,USDA Soybean Oil Net Export Sales,-,-,5.2,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,USDA Soybean Oil Net Export Sales Total,-,-,5.2,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Medium,USDA Pork Net Export Sales,-,-,15.4,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Medium,USDA Pork Gross Export Sales,-,-,20.5,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,USDA Soybean Net Export Sales Next Year,-,-,12.5,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,USDA Soybean Net Export Sales,-,-,1127.9,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,USDA Soybean Gross Export Sales,-,-,1142.7,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,USDA Soybean Net Export Sales Total,-,-,1140.4,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,USDA Upland Cotton Net Export Sales,-,-,24.4,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,USDA Upland Cotton Gross Export Sales,-,-,55.7,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,USDA Wheat Net Export Sales Next Year,-,-,0,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,USDA Wheat Net Export Sales,-,-,300.7,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,USDA Wheat Gross Export Sales,-,-,337.7,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Low,USDA Wheat Net Export Sales Total,-,-,300.7,2026-12-31 22:15:41
-Thu Jan 7 2027,20:30,USD,Medium,Exports,-,-,331.355,2026-12-31 22:15:41
-Thu Jan 7 2027,22:00,USD,Low,Durable Goods Orders ex Defense MoM Final,-,-,0.4,2026-12-31 22:15:41
-Thu Jan 7 2027,22:00,USD,Medium,Durable Goods Orders Ex Transp MoM Final,-,-,0.5,2026-12-31 22:15:41
-Thu Jan 7 2027,22:00,USD,Low,Durable Goods Orders,-,-,0.1,2026-12-31 22:15:41
-Thu Jan 7 2027,22:00,USD,Medium,Factory Orders MoM,-,-0.8,1,2026-12-31 22:15:41
-Thu Jan 7 2027,22:00,USD,Low,Factory Orders ex Transportation,-,-,1.3,2026-12-31 22:15:41
-Thu Jan 7 2027,22:00,USD,Low,Orders For Non-defense Capital Goods Excluding Aircraft,-,-,1.1,2026-12-31 22:15:41
-Thu Jan 7 2027,22:00,USD,Low,ISM Services New Orders,-,-,61.9,2026-12-31 22:15:41
-Thu Jan 7 2027,22:00,USD,Low,ISM Services Employment,-,-,48.9,2026-12-31 22:15:41
-Thu Jan 7 2027,22:00,USD,High,ISM Services PMI,-,55,55.8,2026-12-31 22:15:41
-Thu Jan 7 2027,22:00,USD,Low,ISM Services Business Activity,-,-,59.4,2026-12-31 22:15:41
-Thu Jan 7 2027,22:00,USD,Low,ISM Services Prices,-,-,68.5,2026-12-31 22:15:41
-Thu Jan 7 2027,22:30,USD,Low,EIA Natural Gas Stocks Change,-,-,-79,2026-12-31 22:15:41
-Thu Jan 7 2027,23:30,USD,Medium,4-Week Bill Auction Allotted at High,-,-,-,2026-12-31 22:15:41
-Thu Jan 7 2027,23:30,USD,Medium,4-Week Bill Auction Bid-to-Cover,-,-,-,2026-12-31 22:15:41
-Thu Jan 7 2027,23:30,USD,Low,4-Week Bill Auction,-,-,-,2026-12-31 22:15:41
-Thu Jan 7 2027,23:30,USD,Medium,4-Week Bill Auction Total Accepted,-,-,-,2026-12-31 22:15:41
-Fri Jan 8 2027,00:00,USD,Low,30-Year Mortgage Rate,-,-,7.25,2026-12-31 22:15:41
-Fri Jan 8 2027,04:30,USD,Low,Fed Balance Sheet,-,-,6.75064,2026-12-31 22:15:41
+Mon Dec 28 2026,20:30,USD,Medium,Retail Inventories Ex Autos MoM Adv,-0.3,-,0.6,2027-01-01 02:45:02
+Mon Dec 28 2026,20:30,USD,Medium,Wholesale Inventories MoM Adv,0.2,-,0.9,2027-01-01 02:45:02
+Mon Dec 28 2026,20:30,USD,Medium,Goods Trade Balance Adv,-162.7,-147.2,-149.5,2027-01-01 02:45:02
+Mon Dec 28 2026,22:30,USD,Medium,Dallas Fed Manufacturing Index,-1.9,-,6.8,2027-01-01 02:45:02
+Mon Dec 28 2026,23:00,USD,Low,USDA Corn Export Inspections,1160.779,-,996.487,2027-01-01 02:45:02
+Mon Dec 28 2026,23:00,USD,Low,USDA Soybean Export Inspections,1513.323,-,1242.074,2027-01-01 02:45:02
+Mon Dec 28 2026,23:00,USD,Low,USDA Wheat Export Inspections,225.027,-,435.401,2027-01-01 02:45:02
+Mon Dec 28 2026,23:30,USD,Medium,6-Month Bill Auction Allotted at High,74.74,-,10.68,2027-01-01 02:45:02
+Mon Dec 28 2026,23:30,USD,Medium,6-Month Bill Auction Bid-to-Cover,3.02,-,2.69,2027-01-01 02:45:02
+Mon Dec 28 2026,23:30,USD,Low,6-Month Bill Auction,4.51,-,4.5,2027-01-01 02:45:02
+Mon Dec 28 2026,23:30,USD,Medium,6-Month Bill Auction Total Accepted,89.6544,-,89.0703,2027-01-01 02:45:02
+Mon Dec 28 2026,23:30,USD,Medium,2-Year Note Auction Allotted at High,82,-,74.54,2027-01-01 02:45:02
+Mon Dec 28 2026,23:30,USD,Medium,2-Year Note Auction Bid-to-Cover,2.47,-,2.65,2027-01-01 02:45:02
+Mon Dec 28 2026,23:30,USD,Low,2-Year Note Auction,4.864,-,4.7,2027-01-01 02:45:02
+Mon Dec 28 2026,23:30,USD,Medium,2-Year Note Auction Total Accepted,69,-,69.0001,2027-01-01 02:45:02
+Tue Dec 29 2026,01:00,USD,Medium,5-Year Note Auction Allotted at High,49.19,-,63.47,2027-01-01 02:45:02
+Tue Dec 29 2026,01:00,USD,Medium,5-Year Note Auction Bid-to-Cover,2.26,-,2.37,2027-01-01 02:45:02
+Tue Dec 29 2026,01:00,USD,Low,5-Year Note Auction,4.888,-,4.719,2027-01-01 02:45:02
+Tue Dec 29 2026,01:00,USD,Medium,5-Year Note Auction Total Accepted,70,-,70,2027-01-01 02:45:02
+Tue Dec 29 2026,01:00,USD,Medium,3-Month Bill Auction Allotted at High,4.86,-,4,2027-01-01 02:45:02
+Tue Dec 29 2026,01:00,USD,Medium,3-Month Bill Auction Bid-to-Cover,2.92,-,2.82,2027-01-01 02:45:02
+Tue Dec 29 2026,01:00,USD,Low,3-Month Bill Auction,4.365,-,4.345,2027-01-01 02:45:02
+Tue Dec 29 2026,01:00,USD,Medium,3-Month Bill Auction Total Accepted,-,-,-,2027-01-01 02:45:02
+Tue Dec 29 2026,04:30,USD,Low,Fed Balance Sheet,6.75806,-,6.74968,2027-01-01 02:45:02
+Tue Dec 29 2026,20:55,USD,Low,Redbook YoY,12.1,-,11.6,2027-01-01 02:45:02
+Tue Dec 29 2026,21:00,USD,Low,House Price Index,441.9,-,444.6,2027-01-01 02:45:02
+Tue Dec 29 2026,21:00,USD,Low,House Price Index MoM,-0.6,-,0.1,2027-01-01 02:45:02
+Tue Dec 29 2026,21:00,USD,Low,House Price Index YoY,1.5,-,2.6,2027-01-01 02:45:02
+Tue Dec 29 2026,21:00,USD,Low,S&P/Case-Shiller Home Price MoM,-0.4,-,-0.6,2027-01-01 02:45:02
+Tue Dec 29 2026,21:00,USD,Medium,S&P/Case-Shiller 20-City Home Price MoM s.a,0.2,0.1,0.1,2027-01-01 02:45:02
+Tue Dec 29 2026,21:00,USD,Medium,S&P/Case-Shiller Home Price YoY,2.4,2.4,2.6,2027-01-01 02:45:02
+Tue Dec 29 2026,22:30,USD,Low,Dallas Fed Services Revenues Index,3,-,4.5,2027-01-01 02:45:02
+Tue Dec 29 2026,22:30,USD,Low,Dallas Fed Services Index,-3.5,-,-2.1,2027-01-01 02:45:02
+Wed Dec 30 2026,01:00,USD,Medium,7-Year Note Auction Allotted at High,88.76,-,41.41,2027-01-01 02:45:02
+Wed Dec 30 2026,01:00,USD,Medium,7-Year Note Auction Bid-to-Cover,2.3,-,2.43,2027-01-01 02:45:02
+Wed Dec 30 2026,01:00,USD,Low,7-Year Note Auction,4.985,-,4.708,2027-01-01 02:45:02
+Wed Dec 30 2026,01:00,USD,Medium,7-Year Note Auction Total Accepted,44,-,44.0001,2027-01-01 02:45:02
+Wed Dec 30 2026,04:30,USD,Low,API Cushing Number,-0.411,-,1.734,2027-01-01 02:45:02
+Wed Dec 30 2026,04:30,USD,Medium,API Crude Oil Stock Change,8.508,-0.45,2.484,2027-01-01 02:45:02
+Wed Dec 30 2026,04:30,USD,Low,API Distillate Stocks,1.127,2.1,3.798,2027-01-01 02:45:02
+Wed Dec 30 2026,04:30,USD,Low,API Gasoline Stocks,-2.066,3.085,4.056,2027-01-01 02:45:02
+Wed Dec 30 2026,04:30,USD,Low,API Heating Oil,-0.565,-,0.223,2027-01-01 02:45:02
+Wed Dec 30 2026,04:30,USD,Low,API Crude Imports,-0.32,-,0.556,2027-01-01 02:45:02
+Wed Dec 30 2026,04:30,USD,Low,API Product Imports,0.041,-,0.246,2027-01-01 02:45:02
+Wed Dec 30 2026,04:30,USD,Low,API Crude Runs,0.014,-,-0.06,2027-01-01 02:45:02
+Wed Dec 30 2026,21:45,USD,Medium,Chicago PMI,53.9,56,57.4,2027-01-01 02:45:02
+Wed Dec 30 2026,22:30,USD,Medium,EIA Ethanol Production,1125,-,1190,2027-01-01 02:45:02
+Wed Dec 30 2026,22:30,USD,Medium,EIA Ethanol Stocks,25288,-,24580,2027-01-01 02:45:02
+Wed Dec 30 2026,22:30,USD,Low,EIA Cushing Crude Oil Stocks Change,-0.039,-,1.218,2027-01-01 02:45:02
+Wed Dec 30 2026,22:30,USD,Low,EIA Crude Oil Imports Change,-0.335,-,1.276,2027-01-01 02:45:02
+Wed Dec 30 2026,22:30,USD,Low,EIA Refinery Crude Runs Change,-0.225,-,0.313,2027-01-01 02:45:02
+Wed Dec 30 2026,22:30,USD,Low,EIA Distillate Fuel Production Change,-0.028,-,0.027,2027-01-01 02:45:02
+Wed Dec 30 2026,22:30,USD,Low,EIA Gasoline Production Change,0.096,-,0.039,2027-01-01 02:45:02
+Wed Dec 30 2026,22:30,USD,Medium,EIA Crude Oil Stocks Change,4.96,-0.45,0.828,2027-01-01 02:45:02
+Wed Dec 30 2026,22:30,USD,Low,EIA Distillate Stocks Change,4.383,2.1,1.661,2027-01-01 02:45:02
+Wed Dec 30 2026,22:30,USD,Medium,EIA Gasoline Stocks Change,-0.463,3.085,0.877,2027-01-01 02:45:02
+Wed Dec 30 2026,22:30,USD,Low,EIA Heating Oil Stocks Change,-0.785,-,0.438,2027-01-01 02:45:02
+Wed Dec 30 2026,22:30,USD,Low,United States-EIA OIL STOCKS-EIA Weekly Rfg Stocks*,0.003,-,1190,2027-01-01 02:45:02
+Wed Dec 30 2026,22:30,USD,Low,EIA Product Imports Change,0.045,-,0.04,2027-01-01 02:45:02
+Wed Dec 30 2026,22:30,USD,Low,EIA Refinery Utilization Change,-0.9,-0.1,1.3,2027-01-01 02:45:02
+Wed Dec 30 2026,22:30,USD,Medium,EIA Crude Oil Exports Change,-0.085,-,-0.323,2027-01-01 02:45:02
+Thu Dec 31 2026,02:00,USD,Medium,Baker Hughes Gas Rig Count,127,-,127,2027-01-01 02:45:02
+Thu Dec 31 2026,02:00,USD,Low,Baker Hughes Oil Rig Count,477,-,477,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,USDA Beef Net Export Sales,-6.4,-,9.6,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,USDA Beef Gross Export Sales,16.2,-,14.2,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,USDA Corn Net Export Sales Next Year,22.4,-,0,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,USDA Corn Net Export Sales Total,1343.8,-,2038.1,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,USDA Soybean Meal Net Export Sales Next Year,0,-,0,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,USDA Soybean Meal Net Export Sales,285.3,-,455.8,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,USDA Soybean Meal Net Export Sales Total,285.3,-,455.8,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,USDA Corn Net Export Sales,1321.4,-,2038.1,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,USDA Corn Gross Export Sales,1335.9,-,2092.8,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,United States-ExportSales-Soybn Oil Exp Sls Nxt Yr Net *,0,-,0,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,USDA Soybean Oil Net Export Sales,5.2,-,2.2,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,USDA Soybean Oil Net Export Sales Total,5.2,-,2.2,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Medium,USDA Pork Net Export Sales,15.4,-,-28,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Medium,USDA Pork Gross Export Sales,20.5,-,27.3,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,USDA Soybean Net Export Sales Next Year,12.5,-,9,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,USDA Soybean Net Export Sales,1127.9,-,421.6,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,USDA Soybean Gross Export Sales,1142.7,-,455.5,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,USDA Soybean Net Export Sales Total,1140.4,-,430.6,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,USDA Upland Cotton Net Export Sales,24.4,-,55.7,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,USDA Upland Cotton Gross Export Sales,55.7,-,109.4,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,USDA Wheat Net Export Sales Next Year,0,-,34,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,USDA Wheat Net Export Sales,300.7,-,458.8,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,USDA Wheat Gross Export Sales,337.7,-,461.4,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,USDA Wheat Net Export Sales Total,300.7,-,492.8,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,Jobless Claims 4-week Average,186.25,-,184.5,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Medium,Initial Jobless Claims,188,190,182,2027-01-01 02:45:02
+Thu Dec 31 2026,20:30,USD,Low,Continuing Jobless Claims,1637,1679,1638,2027-01-01 02:45:02
+Thu Dec 31 2026,22:00,USD,Medium,4-Week Bill Auction Allotted at High,99.23,-,81.32,2027-01-01 02:45:02
+Thu Dec 31 2026,22:00,USD,Medium,4-Week Bill Auction Bid-to-Cover,2.99,-,2.89,2027-01-01 02:45:02
+Thu Dec 31 2026,22:00,USD,Low,4-Week Bill Auction,4.18,-,4.165,2027-01-01 02:45:02
+Thu Dec 31 2026,22:00,USD,Medium,4-Week Bill Auction Total Accepted,97.7934,-,96.8712,2027-01-01 02:45:02
+Thu Dec 31 2026,22:30,USD,Low,EIA Natural Gas Stocks Change,-79,-,-101,2027-01-01 02:45:02
+Fri Jan 1 2027,00:00,USD,Low,30-Year Mortgage Rate,7.25,-,7.21,2027-01-01 02:45:02
+Fri Jan 1 2027,04:30,USD,Low,Fed Balance Sheet,6.75064,-,6.75806,2027-01-01 02:45:02
+Fri Jan 1 2027,22:00,USD,Medium,Truck Sales,-,-,13.28,2027-01-01 02:45:02
+Fri Jan 1 2027,22:00,USD,Medium,Car Sales,-,-,2.43,2027-01-01 02:45:02
+Mon Jan 4 2027,21:45,USD,Low,S&P Global Manufacturing PMI Final,-,-,-,2027-01-01 02:45:02
+Mon Jan 4 2027,22:00,USD,Low,Construction Spending MoM,-,0.4,1.7,2027-01-01 02:45:02
+Mon Jan 4 2027,23:00,USD,Low,USDA Corn Export Inspections,-,-,1160.779,2027-01-01 02:45:02
+Mon Jan 4 2027,23:00,USD,Low,USDA Soybean Export Inspections,-,-,1513.323,2027-01-01 02:45:02
+Mon Jan 4 2027,23:00,USD,Low,USDA Wheat Export Inspections,-,-,225.027,2027-01-01 02:45:02
+Mon Jan 4 2027,23:30,USD,Medium,3-Month Bill Auction Allotted at High,-,-,-,2027-01-01 02:45:02
+Mon Jan 4 2027,23:30,USD,Medium,3-Month Bill Auction Bid-to-Cover,-,-,-,2027-01-01 02:45:02
+Mon Jan 4 2027,23:30,USD,Low,3-Month Bill Auction,-,-,-,2027-01-01 02:45:02
+Mon Jan 4 2027,23:30,USD,Medium,3-Month Bill Auction Total Accepted,-,-,-,2027-01-01 02:45:02
+Mon Jan 4 2027,23:30,USD,Medium,6-Month Bill Auction Allotted at High,-,-,-,2027-01-01 02:45:02
+Mon Jan 4 2027,23:30,USD,Medium,6-Month Bill Auction Bid-to-Cover,-,-,-,2027-01-01 02:45:02
+Mon Jan 4 2027,23:30,USD,Low,6-Month Bill Auction,-,-,-,2027-01-01 02:45:02
+Mon Jan 4 2027,23:30,USD,Medium,6-Month Bill Auction Total Accepted,-,-,-,2027-01-01 02:45:02
+Tue Jan 5 2027,22:00,USD,High,JOLTs Job Openings,-,7.74,7.739,2027-01-01 02:45:02
+Tue Jan 5 2027,22:00,USD,Medium,ISM Manufacturing Employment,-,-,54.2,2027-01-01 02:45:02
+Tue Jan 5 2027,22:00,USD,Low,ISM Manufacturing New Orders,-,-,56.9,2027-01-01 02:45:02
+Tue Jan 5 2027,22:00,USD,Low,ISM Manufacturing Prices,-,69.3,70.2,2027-01-01 02:45:02
+Tue Jan 5 2027,22:00,USD,High,ISM Manufacturing PMI,-,55,55.4,2027-01-01 02:45:02
+Tue Jan 5 2027,22:00,USD,Low,JOLTs Job Quits,-,-,3.3,2027-01-01 02:45:02
+Wed Jan 6 2027,04:30,USD,Low,API Cushing Number,-,-,-0.411,2027-01-01 02:45:02
+Wed Jan 6 2027,04:30,USD,Medium,API Crude Oil Stock Change,-,-,8.508,2027-01-01 02:45:02
+Wed Jan 6 2027,04:30,USD,Low,API Distillate Stocks,-,-,1.127,2027-01-01 02:45:02
+Wed Jan 6 2027,04:30,USD,Low,API Gasoline Stocks,-,-,-2.066,2027-01-01 02:45:02
+Wed Jan 6 2027,04:30,USD,Low,API Heating Oil,-,-,-0.565,2027-01-01 02:45:02
+Wed Jan 6 2027,04:30,USD,Low,API Crude Imports,-,-,-0.32,2027-01-01 02:45:02
+Wed Jan 6 2027,04:30,USD,Low,API Product Imports,-,-,0.041,2027-01-01 02:45:02
+Wed Jan 6 2027,04:30,USD,Low,API Crude Runs,-,-,0.014,2027-01-01 02:45:02
+Wed Jan 6 2027,19:00,USD,Medium,MBA 5/1 ARM Contract Rate,-,-,6.39,2027-01-01 02:45:02
+Wed Jan 6 2027,19:00,USD,Medium,MBA 5/1 ARM Effective Rate,-,-,6.68,2027-01-01 02:45:02
+Wed Jan 6 2027,19:00,USD,Medium,MBA 15-Year Mortgage Contract Rate,-,-,6.66,2027-01-01 02:45:02
+Wed Jan 6 2027,19:00,USD,Medium,MBA 15-Year Mortgage Effective Rate,-,-,6.91,2027-01-01 02:45:02
+Wed Jan 6 2027,19:00,USD,Medium,MBA 15-Year Mortgage Points,-,-,0.99,2027-01-01 02:45:02
+Wed Jan 6 2027,19:00,USD,Low,MBA Mortgage Applications,-,-,-6,2027-01-01 02:45:02
+Wed Jan 6 2027,19:00,USD,Medium,MBA 30-Year Mortgage Rate,-,-,7.3,2027-01-01 02:45:02
+Wed Jan 6 2027,19:00,USD,Low,MBA Mortgage Market Index,-,-,188.9,2027-01-01 02:45:02
+Wed Jan 6 2027,19:00,USD,Low,MBA Purchase Index,-,-,139.9,2027-01-01 02:45:02
+Wed Jan 6 2027,19:00,USD,Low,MBA Mortgage Refinance Index,-,-,477.6,2027-01-01 02:45:02
+Wed Jan 6 2027,19:00,USD,Medium,MBA 5/1 ARM Points,-,-,0.8,2027-01-01 02:45:02
+Wed Jan 6 2027,20:15,USD,Medium,ADP Employment Change,-,43,76,2027-01-01 02:45:02
+Wed Jan 6 2027,21:45,USD,Low,S&P Global Services PMI Final,-,-,-,2027-01-01 02:45:02
+Wed Jan 6 2027,21:45,USD,Low,S&P Global Composite PMI Final,-,-,-,2027-01-01 02:45:02
+Wed Jan 6 2027,22:30,USD,Medium,EIA Ethanol Production,1125,-,1125,2027-01-01 02:45:02
+Wed Jan 6 2027,22:30,USD,Medium,EIA Ethanol Stocks,-,-,25288,2027-01-01 02:45:02
+Wed Jan 6 2027,22:30,USD,Low,EIA Cushing Crude Oil Stocks Change,-,-,-0.039,2027-01-01 02:45:02
+Wed Jan 6 2027,22:30,USD,Low,EIA Crude Oil Imports Change,-,-,-0.335,2027-01-01 02:45:02
+Wed Jan 6 2027,22:30,USD,Low,EIA Refinery Crude Runs Change,-,-,-0.225,2027-01-01 02:45:02
+Wed Jan 6 2027,22:30,USD,Low,EIA Distillate Fuel Production Change,-,-,-0.028,2027-01-01 02:45:02
+Wed Jan 6 2027,22:30,USD,Low,EIA Gasoline Production Change,-,-,0.096,2027-01-01 02:45:02
+Wed Jan 6 2027,22:30,USD,Medium,EIA Crude Oil Stocks Change,-,-,4.96,2027-01-01 02:45:02
+Wed Jan 6 2027,22:30,USD,Low,EIA Distillate Stocks Change,-,-,4.383,2027-01-01 02:45:02
+Wed Jan 6 2027,22:30,USD,Medium,EIA Gasoline Stocks Change,-,-,-0.463,2027-01-01 02:45:02
+Wed Jan 6 2027,22:30,USD,Low,EIA Heating Oil Stocks Change,-,-,-0.785,2027-01-01 02:45:02
+Wed Jan 6 2027,22:30,USD,Low,United States-EIA OIL STOCKS-EIA Weekly Rfg Stocks*,-,-,0.003,2027-01-01 02:45:02
+Wed Jan 6 2027,22:30,USD,Low,EIA Product Imports Change,-,-,0.045,2027-01-01 02:45:02
+Wed Jan 6 2027,22:30,USD,Low,EIA Refinery Utilization Change,-,-,-0.9,2027-01-01 02:45:02
+Wed Jan 6 2027,22:30,USD,Medium,EIA Crude Oil Exports Change,-,-,-0.085,2027-01-01 02:45:02
+Thu Jan 7 2027,00:00,USD,Medium,Overall Comprehensive Risk,-,-,7.68,2027-01-01 02:45:02
+Thu Jan 7 2027,17:30,USD,Low,Challenger Job Cuts,-,-,75.321,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,Jobless Claims 4-week Average,-,-,186.25,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Medium,Initial Jobless Claims,-,-,188,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,Continuing Jobless Claims,-,-,1637,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Medium,Goods Trade Balance,-,-,-149.68,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Medium,Balance of Trade,-,-118.8,-120.3,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,USDA Beef Net Export Sales,-,-,-6.4,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,USDA Beef Gross Export Sales,-,-,16.2,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,USDA Corn Net Export Sales Next Year,-,-,22.4,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,USDA Corn Net Export Sales Total,-,-,1343.8,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,USDA Soybean Meal Net Export Sales Next Year,-,-,0,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,USDA Soybean Meal Net Export Sales,-,-,285.3,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,USDA Soybean Meal Net Export Sales Total,-,-,285.3,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,USDA Corn Net Export Sales,-,-,1321.4,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,USDA Corn Gross Export Sales,-,-,1335.9,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,United States-ExportSales-Soybn Oil Exp Sls Nxt Yr Net *,-,-,0,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,USDA Soybean Oil Net Export Sales,-,-,5.2,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,USDA Soybean Oil Net Export Sales Total,-,-,5.2,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Medium,USDA Pork Net Export Sales,-,-,15.4,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Medium,USDA Pork Gross Export Sales,-,-,20.5,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,USDA Soybean Net Export Sales Next Year,-,-,12.5,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,USDA Soybean Net Export Sales,-,-,1127.9,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,USDA Soybean Gross Export Sales,-,-,1142.7,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,USDA Soybean Net Export Sales Total,-,-,1140.4,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,USDA Upland Cotton Net Export Sales,-,-,24.4,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,USDA Upland Cotton Gross Export Sales,-,-,55.7,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,USDA Wheat Net Export Sales Next Year,-,-,0,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,USDA Wheat Net Export Sales,-,-,300.7,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,USDA Wheat Gross Export Sales,-,-,337.7,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Low,USDA Wheat Net Export Sales Total,-,-,300.7,2027-01-01 02:45:02
+Thu Jan 7 2027,20:30,USD,Medium,Exports,-,-,331.355,2027-01-01 02:45:02
+Thu Jan 7 2027,22:00,USD,Low,Durable Goods Orders ex Defense MoM Final,-,-,0.4,2027-01-01 02:45:02
+Thu Jan 7 2027,22:00,USD,Medium,Durable Goods Orders Ex Transp MoM Final,-,-,0.5,2027-01-01 02:45:02
+Thu Jan 7 2027,22:00,USD,Low,Durable Goods Orders,-,-,0.1,2027-01-01 02:45:02
+Thu Jan 7 2027,22:00,USD,Medium,Factory Orders MoM,-,-0.8,1,2027-01-01 02:45:02
+Thu Jan 7 2027,22:00,USD,Low,Factory Orders ex Transportation,-,-,1.3,2027-01-01 02:45:02
+Thu Jan 7 2027,22:00,USD,Low,Orders For Non-defense Capital Goods Excluding Aircraft,-,-,1.1,2027-01-01 02:45:02
+Thu Jan 7 2027,22:00,USD,Low,ISM Services New Orders,-,-,61.9,2027-01-01 02:45:02
+Thu Jan 7 2027,22:00,USD,Low,ISM Services Employment,-,-,48.9,2027-01-01 02:45:02
+Thu Jan 7 2027,22:00,USD,High,ISM Services PMI,-,55,55.8,2027-01-01 02:45:02
+Thu Jan 7 2027,22:00,USD,Low,ISM Services Business Activity,-,-,59.4,2027-01-01 02:45:02
+Thu Jan 7 2027,22:00,USD,Low,ISM Services Prices,-,-,68.5,2027-01-01 02:45:02
+Thu Jan 7 2027,22:30,USD,Low,EIA Natural Gas Stocks Change,-,-,-79,2027-01-01 02:45:02
+Thu Jan 7 2027,23:30,USD,Medium,4-Week Bill Auction Allotted at High,-,-,-,2027-01-01 02:45:02
+Thu Jan 7 2027,23:30,USD,Medium,4-Week Bill Auction Bid-to-Cover,-,-,-,2027-01-01 02:45:02
+Thu Jan 7 2027,23:30,USD,Low,4-Week Bill Auction,-,-,-,2027-01-01 02:45:02
+Thu Jan 7 2027,23:30,USD,Medium,4-Week Bill Auction Total Accepted,-,-,-,2027-01-01 02:45:02
+Fri Jan 8 2027,00:00,USD,Low,30-Year Mortgage Rate,-,-,7.25,2027-01-01 02:45:02
+Fri Jan 8 2027,04:30,USD,Low,Fed Balance Sheet,-,-,6.75064,2027-01-01 02:45:02
+Fri Jan 8 2027,20:30,USD,Medium,Average Hourly Earnings MoM,-,0.3,0.2,2027-01-01 02:45:02
+Fri Jan 8 2027,20:30,USD,Medium,Average Hourly Earnings YoY,-,3.2,3,2027-01-01 02:45:02
+Fri Jan 8 2027,20:30,USD,Low,Government Payrolls,-,-,-12,2027-01-01 02:45:02
+Fri Jan 8 2027,20:30,USD,Medium,Participation Rate,-,-,61.8,2027-01-01 02:45:02
+Fri Jan 8 2027,20:30,USD,Low,Manufacturing Payrolls,-,10,13,2027-01-01 02:45:02
+Fri Jan 8 2027,20:30,USD,High,Non Farm Payrolls,-,67,-6,2027-01-01 02:45:02
+Fri Jan 8 2027,20:30,USD,Low,Nonfarm Payrolls Private,-,62,6,2027-01-01 02:45:02
+Fri Jan 8 2027,20:30,USD,Low,U6 Unemployment Rate,-,-,7.5,2027-01-01 02:45:02
+Fri Jan 8 2027,20:30,USD,High,Unemployment Rate,-,4.1,4,2027-01-01 02:45:02
+Fri Jan 8 2027,20:30,USD,Low,Average Weekly Hours,-,34.4,34.4,2027-01-01 02:45:02
+Fri Jan 8 2027,20:30,USD,Low,United States-Payroll Benchmark-Payrolls B'mark NSA Rev*,-,-,-862,2027-01-01 02:45:02
+Fri Jan 8 2027,20:30,USD,Low,United States-Payroll Benchmark SA-Payrolls Benchmark SA*,-,-,-898,2027-01-01 02:45:02
+Fri Jan 8 2027,22:00,USD,Low,Michigan Inflation Expectations Prel,-,-,3.5,2027-01-01 02:45:02
+Fri Jan 8 2027,22:00,USD,Low,Michigan 5 Year Inflation Expectations Prel,-,-,3.2,2027-01-01 02:45:02
+Fri Jan 8 2027,22:00,USD,Low,Michigan Current Conditions Prel,-,-,50.8,2027-01-01 02:45:02
+Fri Jan 8 2027,22:00,USD,Low,Michigan Consumer Expectations Prel,-,-,58.8,2027-01-01 02:45:02
+Fri Jan 8 2027,22:00,USD,High,Michigan Consumer Sentiment Prel,-,55,55.7,2027-01-01 02:45:02
+Fri Jan 8 2027,22:00,USD,Low,Wholesale Sales MoM,-,-,1.1,2027-01-01 02:45:02
+Fri Jan 8 2027,22:00,USD,Low,Wholesale Inventories MoM,-,0.5,1.1,2027-01-01 02:45:02
+Fri Jan 8 2027,23:00,USD,Medium,United States-NY Fed Consumer Expectation-NY Fed Inflation Expectation 1yr *,-,-,3.49,2027-01-01 02:45:02
+Sat Jan 9 2027,02:00,USD,Medium,Baker Hughes Gas Rig Count,-,-,127,2027-01-01 02:45:02
+Sat Jan 9 2027,02:00,USD,Low,Baker Hughes Oil Rig Count,-,-,477,2027-01-01 02:45:02
+Sat Jan 9 2027,03:00,USD,Low,Consumer Credit Change,-,10,6.15,2027-01-01 02:45:02
